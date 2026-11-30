@@ -12,7 +12,7 @@ import {
 import productCategories from "../data/productCategories.json";
 import productsData from "../data/products.json";
 
-const FONT_IMPORT_URL =
+const FONT_IMPORT_URL = 
   "https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap";
 
 const fadeIn = {
