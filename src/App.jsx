@@ -1,23 +1,15 @@
-import React from "react";
-import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import Home from "./page/Home";
-import Application from "./page/Application";
-import Product from "./page/Product"; 
-import ProductDetails from "./page/ProductDetails";
+import AppRoutes from "./routes/AppRoutes";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
 
 export default function App() {
   return (
-    <div className="app-root">
+    <div className="app-background">
+      <ScrollToTop />
       <Navbar />
-      <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/application" element={<Application />} />
-          {/* <Route path="/product" element={<Product />} />  */}
-          <Route path="/product/:id" element={<ProductDetails />} />
-        </Routes>
-      </main>
+      <AppRoutes />
+      <Footer />
     </div>
   );
 }

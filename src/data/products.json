@@ -1,77 +1,244 @@
 [
   {
     "id": 1,
-    "title": "Architectural Facade & Engineering Solutions",
-    "description1": "We transform architectural concepts into reliable, aesthetically refined spaces through innovative facade systems and engineering excellence.",
-    "description2": "From modern office buildings to complex infrastructure projects, our solutions combine design precision with structural integrity.",
-    "image": "Architectural_Facade-img.jpg",
-    "gallery": [
-      "Buildings-img1.jpg",
-      "Buildings-img2.jpg",
-      "Buildings-img3.jpg"  
-      
-    ]
+    "category": "doors",
+    "name": "High Speed Performance Doors",
+    "slug": "high-speed-performance-doors",
+    "image": "/High_Speed_Performance_Doors.png",
+    "description": "High Speed Performance Doors engineered for high-traffic industrial environments where speed, safety, and operational efficiency are essential. Featuring rapid opening and closing, durable construction, and intelligent automation, these doors help reduce energy loss, improve productivity, and deliver reliable performance across warehouses, factories, logistics centres, cleanrooms, and cold storage facilities."
   },
   {
     "id": 2,
-    "title": "Drywall & Glass Partitions",
-    "description1": "Floor-to-ceiling glass systems with curved designs and geometric patterns for modern office spaces.",
-    "description2": "Clean, professional wall systems with precision installation and seamless finishes.",
-    "image": "Glass_Systems-img.jpeg",
-    "gallery": [
-      "gp-img1.jpg",
-      "gp-img2.jpg",
-      "gp-img3.jpg"
-    ]
+    "category": "doors",
+    "name": "Sectional Overhead Doors",
+    "slug": "sectional-overhead-doors",
+    "image": "/Sectional_Overhead_Doors.png",
+    "description": "Sectional Overhead Doors combine strength, insulation, and space-saving design for efficient and secure access. Their vertical opening mechanism maximizes usable space while delivering reliable, energy-efficient performance for warehouses, factories, logistics centres, automotive workshops, and commercial facilities."
   },
   {
     "id": 3,
-    "title": "WPC Panel Applications",
-    "description1": "From residential feature walls to modern fencing systems, WPC panels offer sustainable.",
-    "description2": "Weather-resistant solutions that combine natural aesthetics with engineered performance.",
-    "image": "WPC_Panel-img.avif",
-    "gallery": [
-      "gp-img4.jpg",
-      "gp-img5.jpg"
-    ]
+    "category": "doors",
+    "name": "Fire Rated Shutter doors",
+    "slug": "Fire Rated Shutter doors",
+    "image": "/Fire_Rated_Shutter_doors.png",
+    "description": "Fire Rated Shutter Doors are engineered to protect life and property by limiting the spread of fire and smoke. Featuring automatic emergency operation, robust steel construction, and seamless integration with fire safety systems, these doors provide reliable fire protection for warehouses, factories, commercial buildings, hospitals, and parking facilities."
   },
   {
     "id": 4,
-    "title": "Renewable Solutions",
-    "description1": "Integrating sustainable energy systems into architectural design.",
-    "description2": "Solar panels, photovoltaic facades, and energy-efficient building solutions.",
-    "image": "Renewable_Solutions-img.jpeg",
-    "gallery": [
-      "Renewable_Solutions-img1.webp",
-      "Renewable_Solutions-img2.webp",
-      "Renewable_Solutions-img3.webp"
-    ]
+    "category": "doors",
+    "name": "Garage Doors",
+    "slug": "garage-doors",
+    "image": "/garage-doors.png",
+    "description": "Garage Doors are engineered to provide secure, reliable, and convenient access for residential and commercial properties. Featuring durable construction, smooth operation, and customizable designs, these doors deliver long-lasting performance, energy efficiency, and enhanced architectural appeal."
   },
   {
     "id": 5,
-    "title": "Windows Doors",
-    "description1": "The All-Way Concealed Frame Option for HL Imperial Slim System redefines minimalist design.",
-    "description2": "Vista Slim offers precisionengineered frames with slim sightlines that blend indoor comfort with grand outdoor views.",
-    "image": "Windows_Doors-img.webp",
-    "gallery": [
-      "Windows_Doors-img1.jpg",
-      "Windows_Doors-img2.webp",
-      "Windows_Doors-img3.webp",
-      "Windows_Doors-img4.webp",
-      "Windows_Doors-img5.webp"
-    ]
-  } ,
+    "category": "high-speed-doors",
+    "name": "Clean Room Doors",
+    "slug": "clean-room-doors",
+    "image": "/Clean-Room-Doors.png",
+    "description": "Clean Room Doors are engineered for hygienic and controlled environments, featuring airtight sealing, smooth operation, and effective contamination control. Designed for pharmaceutical, healthcare, food processing, and laboratory applications, these doors support stringent hygiene and operational requirements."
+  },
   {
     "id": 6,
-    "title": "Louvers System",
-    "description1": "consists of angled horizontal or vertical slats (fixed or adjustable) designed to control airflow, enhance privacy, and block sunlight, rain, and debris in residential, commercial, and industrial buildings",
-    "description2": "Commonly made from aluminum, wood, or plastic, these systems improve energy efficiency, provide shade, and reduce noise, with applications ranging from facades and windows to automated roof systems.",
-    "image": "Louvers_System-img2.png",
-    "gallery": [
-      "Louvers_System-img1.webp",
-      "Louvers_System-img.jpg",
-      "Louvers_System-img3.jpg",
-      "Louvers_System-img4.png"
-    ]
+    "category": "high-speed-doors",
+    "name": "Emergency Exit Doors",
+    "slug": "emergency-exit-doors",
+    "image": "/emergency-exit-doors.png",
+    "description": "Emergency Exit Doors are engineered to provide safe and reliable emergency egress for commercial and industrial facilities. Featuring durable construction, panic hardware, and compliance with modern fire safety standards, these doors support secure and efficient evacuation during emergency situations."
+  },
+  {
+    "id": 7,
+    "category": "high-speed-doors",
+    "name": "Self Repairing Doors",
+    "slug": "self-repairing-doors",
+    "image": "/Self_Repairing_Doors.png",
+    "description": "Self-Repairing Doors feature an innovative self-resetting curtain system that automatically returns to its guide after accidental impact. This design helps minimize downtime, reduce maintenance requirements, and maintain reliable door operation in demanding industrial environments."
+  },
+
+  {
+    "id": 8,
+    "category": "high-speed-doors",
+    "name": "Roll Up Doors",
+    "slug": "roll-up-doors",
+    "image": "/Roll_Up_Doors.png",
+    "description": "Roll Up Doors are engineered to provide secure, space-efficient access with smooth vertical operation. Designed for warehouses, factories, garages, and commercial buildings, these doors deliver reliable performance, durability, and ease of operation."
+  },
+  {
+    "id": 9,
+    "category": "facade",
+    "name": "Ventilated Facade System",
+    "slug": "ventilated-facade-system",
+    "image": "/Ventilated_Facade_System.png",
+    "description": "Ventilated Facade Systems are engineered to provide effective thermal insulation, weather protection, and contemporary architectural aesthetics through rear-ventilated cladding solutions. Designed for commercial and industrial buildings, these systems support improved building performance and long-term façade durability."
+  },
+  {
+    "id": 10,
+    "category": "facade",
+    "name": "Curtain Wall System",
+    "slug": "curtain-wall-system",
+    "image": "/Curtain_Wall_System.png",
+    "description": "Curtain Wall Systems are engineered to combine aluminium framing with high-performance glazing, delivering elegant, energy-efficient, and durable façade solutions for high-rise and commercial buildings."
+  },
+  {
+    "id": 11,
+    "category": "facade",
+    "name": "Metal Cladding System",
+    "slug": "metal-cladding-system",
+    "image": "/omr-img3.png",
+    "description": "Metal Cladding Systems are engineered using durable aluminium and metal panels to enhance architectural aesthetics while providing long-term weather resistance and structural protection. Designed for demanding building environments, these systems offer a durable and contemporary façade solution."
+  },
+  {
+    "id": 12,
+    "category": "facade",
+    "name": "Architectural Glazing",
+    "slug": "architectural-glazing",
+    "image": "/omeras img 3.png",
+    "description": "Architectural Glazing Systems are engineered with structural and spider glazing solutions to create seamless glass façades with high levels of transparency, structural strength, and contemporary architectural appeal. Designed for modern commercial and architectural projects, these systems provide a clean and sophisticated façade solution."
+  },
+  {
+    "id": 13,
+    "category": "home-automation",
+    "name": "Wired Home Automation",
+    "slug": "wired-home-automation",
+    "image": "/image.png",
+    "description": "ELKO EP Wired Home Automation Systems provide reliable and centralized control of lighting, climate, curtains, security, and other smart devices. Designed for luxury residences, villas, and commercial spaces, these systems enable seamless integration and efficient management of connected environments."
+  },
+  {
+    "id": 14,
+    "category": "home-automation",
+    "name": "Wireless Home Automation",
+    "slug": "wireless-home-automation",
+    "image": "/Wireless_Home_Automation_img.png",
+    "description": "ELKO EP Wireless Home Automation Systems enable seamless control of lighting, appliances, security, and climate through mobile devices without extensive wiring. Designed for existing homes and renovation projects, these systems provide flexible integration and convenient management of connected environments."
+  },
+  {
+    "id": 15,
+    "category": "home-automation",
+    "name": "Hotel Automation",
+    "slug": "hotel-automation",
+    "image": "/Hotel_Automation.png",
+    "description": "ELKO EP Hotel Automation Systems provide intelligent room management with integrated lighting control, HVAC automation, energy management, access control, and guest room automation. Designed for modern hotels and hospitality projects, these systems support efficient operations, enhanced guest comfort, and centralized management."
+  },
+  {
+    "id": 16,
+    "category": "entrance-automation",
+    "name": "Sliding Gates",
+    "slug": "sliding-gates",
+    "image": "/Sliding_Gates.png",
+    "description": "GIBIDI Sliding Gate Systems are engineered to provide smooth, secure, and reliable automated access for residential, commercial, and industrial entrances. Designed for efficient operation and controlled vehicle access, these systems offer dependable performance across a range of entrance applications."
+  },
+  {
+    "id": 17,
+    "category": "entrance-automation",
+    "name": "Telescopic Sliding Gates",
+    "slug": "telescopic-sliding-gates",
+    "image": "/Telescopic_Sliding_Gates.jpg",
+    "description": "GIBIDI Telescopic Sliding Gate Systems are engineered for entrances with limited side space, providing efficient automated operation and maximum opening width. Designed to optimize available space, these systems deliver reliable and secure vehicle access for residential, commercial, and industrial applications."
+  },
+
+  {
+    "id": 19,
+    "category": "entrance-automation",
+    "name": "Retractable Sliding Gates",
+    "slug": "retractable-sliding-gates",
+    "image": "/Retractable_Sliding_Gates.png",
+    "description": "GIBIDI Retractable Sliding Gate Systems are engineered with a space-saving design to provide secure and reliable automated access control. Designed for efficient operation and optimized space utilization, these systems offer dependable vehicle access for residential, commercial, and industrial applications."
+  },
+  {
+    "id": 20,
+    "category": "entrance-automation",
+    "name": "Swing Gates",
+    "slug": "swing-gates",
+    "image": "/Swing_Gates.jpg",
+    "description": "GIBIDI Swing Gate Automation Systems are engineered to provide smooth, quiet, and secure automated operation for residential, commercial, and institutional properties. Designed for reliable access control, these systems deliver consistent performance across a range of entrance applications."
+  },
+  {
+    "id": 21,
+    "category": "mass-transit-system",
+    "name": "Platform Screen Doors",
+    "slug": "platform-screen-doors",
+    "image": "/Platform_Screen_Doors.png",
+    "description": "Platform Screen Door (PSD) Systems are engineered to enhance passenger safety, strengthen platform security, and optimize operational efficiency across metro and urban rail transit systems. Designed for high-traffic environments, these systems provide reliable performance, seamless integration with transit infrastructure, and long-term operational durability."
+  },
+  {
+    "id": 22,
+    "category": "smartroof",
+    "name": "Automated Louvered Roof",
+    "slug": "automated-louvered-roof",
+    "image": "/Automated_Louvered_Roof.png",
+    "description": "Automated Aluminium Louvered Roof Systems are engineered to provide intelligent control of sunlight, ventilation, and weather protection. Designed with motorized aluminium louvers, these systems enhance outdoor comfort while delivering functional performance and contemporary architectural aesthetics."
+  },
+  {
+    "id": 23,
+    "category": "smartroof",
+    "name": "Automated Retractable Fabric Roof",
+    "slug": "automated-retractable-fabric-roof",
+    "image": "/Automated_Retractable_Fabric_Roof.png",
+    "description": "Automated Retractable Fabric Roof Systems are engineered to provide flexible outdoor coverage with smooth motorized operation and effective weather protection. Designed for residential and commercial spaces, these systems enhance outdoor comfort while providing elegant architectural aesthetics and functional versatility."
+  },
+  {
+    "id": 24,
+    "category": "smartroof",
+    "name": "Automated Retractable Aluminum Roof",
+    "slug": "automated-retractable-aluminum-roof",
+    "image": "/Automated_Retractable_Aluminum_Roof.jpg",
+    "description": "Automated Retractable Aluminium Roof Systems are engineered to provide year-round weather protection, natural ventilation, and long-term durability. Designed for seamless integration with contemporary architectural projects, these systems combine functional performance with modern architectural aesthetics."
+  },
+  {
+    "id": 25,
+    "category": "smartroof",
+    "name": "Automated Retractable Awnings",
+    "slug": "automated-retractable-awnings",
+    "image": "/Automated_Retractable_Awnings.jpg",
+    "description": "Automated Retractable Awnings are engineered to provide efficient sun shading, weather protection, and enhanced outdoor comfort. Designed for terraces, balconies, hospitality venues, and commercial environments, these motorized systems combine functional performance with convenient operation and contemporary aesthetics."
+  },
+  {
+    "id": 26,
+    "category": "entrance-automation",
+    "name": "Tripod Turnstiles",
+    "slug": "tripod-turnstiles",
+    "image": "/Tripod_Turnstiles.png",
+    "description": "Tripod Turnstile Systems are engineered to provide controlled and secure pedestrian access with smooth operation and high durability. Designed for seamless integration with modern access control systems, these turnstiles offer reliable performance for commercial, institutional, and public facilities."
+  },
+  {
+    "id": 27,
+    "category": "entrance-automation",
+    "name": "Flap Barriers",
+    "slug": "flap-barriers",
+    "image": "/flap-barriers.png",
+    "description": "Flap Barrier Systems are engineered to provide fast, secure, and controlled pedestrian access. Designed with intelligent access control integration and a modern architectural appearance, these systems are suitable for commercial, institutional, and public facilities."
+  },
+  {
+    "id": 28,
+    "category": "entrance-automation",
+    "name": "Speed Gates",
+    "slug": "speed-gates",
+    "image": "/Speed_Gates.png",
+    "description": "Speed Gate Systems are engineered to provide rapid, secure, and efficient pedestrian access. Designed for seamless integration with RFID, biometric, QR code, and other access control technologies, these systems deliver reliable performance and controlled access for commercial, institutional, and public facilities."
+  },
+  {
+    "id": 29,
+    "category": "entrance-automation",
+    "name": "Automatic Bollards",
+    "slug": "automatic-bollards",
+    "image": "/Automatic_Bollards.png",
+    "description": "Automatic Retractable Bollard Systems are engineered to provide controlled vehicle access while maintaining high levels of security, reliability, and architectural integration. Designed for sensitive and high-security locations, these systems deliver robust performance and effective vehicle access management."
+  },
+  {
+    "id": 30,
+    "category": "entrance-automation",
+    "name": "Road Blockers",
+    "slug": "road-blockers",
+    "image": "/Road_Blockers.png",
+    "description": "Heavy-Duty Hydraulic Road Blocker Systems are engineered to provide robust vehicle security and controlled access for high-security environments. Designed for government facilities, military bases, airports, data centres, and other critical infrastructure, these systems provide reliable protection against unauthorized vehicle access."
+  },
+  {
+    "id": 31,
+    "category": "entrance-automation",
+    "name": "Boom Barriers",
+    "slug": "boom-barriers",
+    "image": "/Boom_Barriers.png",
+    "description": "Automatic Boom Barrier Systems are engineered to provide secure and efficient vehicle access control. Designed for continuous operation, these systems deliver fast opening and closing, reliable performance, and seamless integration with RFID, ANPR, parking management, ticketing, and access control systems across commercial, industrial, residential, and public infrastructure applications."
   }
 ]

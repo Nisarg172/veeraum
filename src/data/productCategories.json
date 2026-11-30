@@ -1,0 +1,214 @@
+[
+  {
+    "id": 1,
+    "title": "Doors",
+    "slug": "doors",
+    "heroImage": "/Door_img.png",
+    "overviewImage": "/Door_img.png",
+    "description": "A comprehensive range of industrial and commercial door solutions engineered for safety, speed, durability, and operational efficiency. Designed for warehouses, factories, airports, logistics centres, and commercial buildings, these door systems provide reliable performance, enhanced security, and long-term operational value.",
+
+    "applications": [
+      {
+        "title": "Warehouse",
+        "image": "/Warehouse_img.png",
+        "description": "Reliable access solutions for warehouse operations."
+      },
+      {
+        "title": "Factory",
+        "image": "/Factory_img.png",
+        "description": "Designed for continuous industrial production."
+      },
+      {
+        "title": "Cold Storage",
+        "image": "/Cold_Storage.png",
+        "description": "Maintain temperature with insulated door systems."
+      },
+      {
+        "title": "Airport",
+        "image": "/Airport_img.png",
+        "description": "High-performance access systems for airport facilities."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "High Speed Doors",
+    "slug": "high-speed-doors",
+    "heroImage": "/High_Speed_Doors.png",
+    "overviewImage": "/High_Speed_Roller_Doors.png",
+    "description": "High-performance industrial roller doors engineered for fast operation, thermal insulation, and continuous use in warehouses, factories, logistics centres, airports, and cold storage facilities.",
+
+    "applications": [
+      {
+        "title": "Warehouse",
+        "image": "/Warehouse_img.png",
+        "description": "Reliable access solutions for warehouse operations."
+      },
+      {
+        "title": "Factory",
+        "image": "/Factory_img.png",
+        "description": "Designed for continuous industrial production."
+      },
+      {
+        "title": "Cold Storage",
+        "image": "/Cold_Storage.png",
+        "description": "Maintain temperature with insulated high-speed door systems."
+      },
+      {
+        "title": "Airport",
+        "image": "/Airport_img.png",
+        "description": "Fast and efficient access solutions for airport facilities."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Facade",
+    "slug": "facade",
+    "heroImage": "/omeras_img1.png",
+    "overviewImage": "/Facade_img_1.png",
+    "description": "Premium OMERAS architectural façade solutions encompassing ventilated façade systems, curtain wall systems, metal cladding, and architectural glazing, designed for commercial, industrial, and public infrastructure projects.",
+    "applications": [
+      {
+        "title": "Commercial Buildings",
+        "image": "/omr-img2.png",
+        "description": "Modern curtain wall and ACP façade systems for offices, business parks, and commercial complexes."
+      },
+      {
+        "title": "Corporate Towers",
+        "image": "/omeras img 3.png",
+        "description": "High-performance architectural façades designed for premium high-rise developments."
+      },
+      {
+        "title": "Metro & Railway Stations",
+        "image": "/omr-img.png",
+        "description": "Durable enamel and metal façade systems for transportation infrastructure."
+      },
+      {
+        "title": "Airports & Public Infrastructure",
+        "image": "/omr-img3.png",
+        "description": "Weather-resistant façade cladding engineered for airports, terminals, and public buildings."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Home Automation",
+    "slug": "home-automation",
+    "heroImage": "/HM_IMG1.png",
+    "overviewImage": "/HM_IMG1.png",
+    "description": "Intelligent Home Automation solutions designed to enhance comfort, security, convenience, and energy efficiency. Integrated systems seamlessly connect lighting, climate control, security, entertainment, and remote access through a unified platform for modern homes, villas, hotels, and luxury residences.",
+    "applications": [
+      {
+        "title": "Luxury Villas",
+        "image": "/Luxury_Villa_Automation.png",
+        "description": "Complete smart home automation with intelligent lighting, climate control, motorized curtains, security, and entertainment systems."
+      },
+      {
+        "title": "Hotels",
+        "image": "/Hotels_img.png",
+        "description": "Smart automation solutions for hotels featuring intelligent room control, lighting, climate management, access control, and energy-efficient operations for an enhanced guest experience."
+      },
+      {
+        "title": "Premium Residences",
+        "image": "/Premium_Residences_img.png",
+        "description": "Personalized home automation systems providing comfort, energy efficiency, and advanced security for modern residences."
+      },
+      {
+        "title": "Smart Homes",
+        "image": "/Smart_Homes.png",
+        "description": "End-to-end automation solutions enabling centralized control of lighting, HVAC, curtains, appliances, and security from anywhere."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Entrance Automation",
+    "slug": "entrance-automation",
+    "heroImage": "/gate_img.png",
+    "overviewImage": "/gates-overview.png",
+    "description": "Comprehensive Entrance Automation solutions designed to deliver secure, intelligent, and efficient access control for vehicles and pedestrians. From automatic gates and boom barriers to turnstiles, bollards, and road blockers, these systems provide reliable performance, enhanced security, and seamless integration with modern access control technologies for residential, commercial, industrial, and high-security applications.",
+    "applications": [
+      {
+        "title": "Residential Villas",
+        "image": "",
+        "description": "Automated entrance solutions featuring sliding gates, swing gates, and access control systems for secure and convenient residential access."
+      },
+      {
+        "title": "Commercial Buildings",
+        "image": "",
+        "description": "Integrated entrance automation with boom barriers, speed gates, turnstiles, and vehicle access control for offices, business parks, and commercial complexes."
+      },
+      {
+        "title": "Industrial Facilities",
+        "image": "",
+        "description": "Heavy-duty entrance automation systems designed for factories, warehouses, logistics centers, and manufacturing facilities with secure vehicle and pedestrian management."
+      },
+      {
+        "title": "Critical Infrastructure",
+        "image": "",
+        "description": "High-security entrance solutions including crash-rated bollards, road blockers, automatic bollards, and access control systems for airports, government facilities, data centers, and other critical infrastructure."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Mass Transit System",
+    "slug": "mass-transit-system",
+    "heroImage": "/mt-img.png",
+    "overviewImage": "/mass-transit-overview.png",
+    "description": "Comprehensive Mass Transit System solutions designed to enhance passenger safety, improve operational efficiency, and optimize passenger flow across metro stations, railway stations, airports, and other public transportation infrastructure. Engineered for high-traffic environments, these solutions deliver reliable performance, seamless integration, and long-term durability.",
+    "applications": [
+      {
+        "title": "Metro Stations",
+        "image": "/Metro_Stations.jpg",
+        "description": "Platform safety and access solutions designed for modern metro stations, ensuring efficient passenger movement and enhanced operational reliability."
+      },
+      {
+        "title": "Railway Stations",
+        "image": "/Railway_Stations.jpg",
+        "description": "Robust entrance, platform, and access control systems engineered for high-volume railway stations and transportation hubs."
+      },
+      {
+        "title": "Airports",
+        "image": "/Airports.avif",
+        "description": "Automated access and passenger flow management solutions for airport terminals, security checkpoints, and boarding areas."
+      },
+      {
+        "title": "Bus Terminals & Public Transport Hubs",
+        "image": "/Bus_Terminals.jpg",
+        "description": "Reliable pedestrian access and transit infrastructure solutions that improve safety, accessibility, and passenger convenience in public transport facilities."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Smartroof",
+    "slug": "smartroof",
+    "heroImage": "/smrtroof_img.jpeg",
+    "overviewImage": "/smartroof-overview.png",
+    "description": "Premium Smartroof systems combining innovative architectural design with intelligent automation to create flexible indoor and outdoor spaces. Motorized roof solutions provide protection from sun, rain, and wind while enhancing comfort, aesthetics, and year-round usability across residential and commercial environments.",
+    "applications": [
+      {
+        "title": "Luxury Villas",
+        "image": "/Smartroof_Villas.jpg",
+        "description": "Motorized smart roof systems designed for terraces, patios, gardens, and outdoor living spaces in luxury residences."
+      },
+      {
+        "title": "Restaurants & Cafés",
+        "image": "/Smartroof_Restaurants.jpg",
+        "description": "Retractable roof solutions that create comfortable outdoor dining spaces while protecting guests from changing weather conditions."
+      },
+      {
+        "title": "Hotels & Resorts",
+        "image": "/Smartroof_Hotels.jpg",
+        "description": "Elegant automated roofing systems for rooftop lounges, swimming pools, courtyards, and hospitality venues."
+      },
+      {
+        "title": "Commercial Spaces",
+        "image": "/Smartroof_Commercial.jpg",
+        "description": "Smart roof solutions for office terraces, event venues, shopping centers, and commercial outdoor environments."
+      }
+    ]
+  }
+]

@@ -1,0 +1,3094 @@
+[
+  {
+    "slug": "high-speed-performance-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Pro-Speed Series",
+      "title": "Industrial High-Speed Roller Doors",
+      "description": "Engineered for extreme cycle frequency and climate isolation in heavy industrial and commercial facilities.",
+      "image": "/Industrial_High_Speed_Roller_Doors.png"
+    },
+
+    "overview": {
+      "title": "Precision Entrance Automation",
+      "image": "/High_Speed_Roller_Doors.png",
+      "description": "The Pro-Speed Series incorporates German-engineered drive technology and high-grade self-healing curtain mechanisms, engineered to optimize workflow in high-speed industrial environments while maintaining operational safety and thermal integrity.",
+      "highlights": [
+        "Self-repairing lateral track system after accidental impact.",
+        "Advanced frequency inverter motor for smooth operation.",
+        "Custom sizes available up to 10m width and 8m height."
+      ]
+    },
+
+    "features": {
+      "title": "Engineered for Superior Performance",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Ultra High-Speed Operation",
+          "description": "Rapid opening and closing cycles for maximum productivity."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Advanced Safety Sensors",
+          "description": "Integrated light curtain and safety edge protection."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart PLC Controller",
+          "description": "Supports automation and BMS integration."
+        },
+        {
+          "icon": "Layers",
+          "title": "Wind Resistant",
+          "description": "Heavy-duty structure for demanding environments."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Self-healing curtain with minimal servicing."
+        },
+        {
+          "icon": "Lock",
+          "title": "Thermal Sealing",
+          "description": "Excellent insulation and airtight sealing."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Designed for Diverse Industries",
+      "items": [
+        {
+          "title": "Warehouse",
+          "image": "/Warehouse_img.png",
+          "description": "Reliable access solutions for warehouse operations."
+        },
+        {
+          "title": "Factory",
+          "image": "/Factory_img.png",
+          "description": "Designed for continuous industrial production."
+        },
+        {
+          "title": "Cold Storage",
+          "image": "/Cold_Storage.png",
+          "description": "Maintain temperature with insulated door systems."
+        },
+        {
+          "title": "Airport",
+          "image": "/Airport_img.png",
+          "description": "High-performance access systems for airport facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "High-Speed Door Installation",
+        "image": "/High_Speed_Door_Installation.png"
+      },
+      {
+        "title": "Industrial Speed Door",
+        "image": "/Control_Panel_img.jpg"
+      },
+      {
+        "title": "High-Speed Industrial Door",
+        "image": "/Track_System.jpg"
+      },
+      {
+        "title": "Warehouse Speed Door",
+        "image": "/Industrial_Application.avif"
+      }
+    ]
+  },
+  {
+    "slug": "sectional-overhead-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Industrial Series",
+      "title": "Industrial Sectional Overhead Doors",
+      "description": "Heavy-duty insulated sectional doors engineered for warehouses, logistics hubs, factories, and loading bays, delivering superior thermal insulation, durability, and smooth vertical operation.",
+      "image": "/Industrial_Sectional_Overhead_Doors.png"
+    },
+
+    "overview": {
+      "title": "Heavy-Duty Vertical Access Solution",
+      "image": "/Sectional_Overhead_Doors.png",
+      "description": "Industrial Sectional Overhead Doors are engineered for demanding industrial environments where reliable operation, thermal efficiency, and optimal space utilization are essential. Featuring insulated sandwich panels, precision-balanced spring systems, and smooth overhead tracks, these doors provide long-lasting performance with minimal maintenance requirements.",
+      "highlights": [
+        "40mm insulated sandwich panels for superior thermal performance.",
+        "Vertical overhead opening maximizes usable floor and wall space.",
+        "Smooth, quiet operation with high-cycle spring mechanism."
+      ]
+    },
+
+    "features": {
+      "title": "Built for Industrial Performance",
+      "items": [
+        {
+          "icon": "Layers",
+          "title": "Insulated Panels",
+          "description": "40mm insulated panels improve thermal efficiency and energy savings."
+        },
+        {
+          "icon": "MoveVertical",
+          "title": "Vertical Opening",
+          "description": "Opens vertically to maximize usable workspace and loading access."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Enhanced Safety",
+          "description": "Equipped with safety devices for reliable and secure operation."
+        },
+        {
+          "icon": "Wind",
+          "title": "Weather Resistant",
+          "description": "Excellent sealing protects against dust, rain, and harsh weather."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Robust components ensure dependable long-term performance."
+        },
+        {
+          "icon": "Volume2",
+          "title": "Quiet Operation",
+          "description": "Balanced lifting mechanism delivers smooth and silent movement."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Industrial Applications",
+      "items": [
+        {
+          "title": "Warehouse",
+          "image": "/Warehouse_img.png",
+          "description": "Efficient loading and unloading with reliable insulated access."
+        },
+        {
+          "title": "Manufacturing Plants",
+          "image": "/Factory_img.png",
+          "description": "Heavy-duty operation for continuous industrial production."
+        },
+        {
+          "title": "Distribution Centers",
+          "image": "/Distribution_Center.png",
+          "description": "Optimized logistics flow with secure overhead access."
+        },
+        {
+          "title": "Loading Dock",
+          "image": "/Loading_Dock.png",
+          "description": "Ideal for loading bays requiring insulation, durability, and fast operation."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Industrial Warehouse Installation",
+        "image": "/Industrial_Warehouse_Installation.webp"
+      },
+      {
+        "title": "Loading Dock Door",
+        "image": "/Loading_Dock_Door.jpeg"
+      },
+      {
+        "title": "Full Vision Sectional Door",
+        "image": "/Full_Vision_Sectional_Door.png"
+      },
+      {
+        "title": "Logistics Facility",
+        "image": "/Logistics_Facility_Door.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "Fire Rated Shutter doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Fire Protection Series",
+      "title": "Fire Rated Shutter Doors",
+      "description": "Certified fire-resistant rolling shutters designed to contain fire, protect property, and provide safe compartmentalization in commercial and industrial buildings.",
+      "image": "/Fire_Rated_Shutter_doors.png"
+    },
+
+    "overview": {
+      "title": "Reliable Passive Fire Protection",
+      "image": "/Hospitals_Public_Buildings1.png",
+      "description": "Fire Rated Doors are engineered to prevent the spread of fire and smoke, providing enhanced safety for industrial, commercial, and public buildings. Manufactured from high-strength galvanized steel and integrated with automatic fire response systems, these doors provide dependable protection while maintaining smooth and reliable day-to-day operation.",
+      "highlights": [
+        "Certified fire resistance for enhanced building safety.",
+        "Automatic closing system activated during fire emergencies.",
+        "Heavy-duty galvanized steel construction for long service life."
+      ]
+    },
+
+    "features": {
+      "title": "Advanced Fire Protection Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Fire Rated Protection",
+          "description": "Designed to resist fire and limit flame spread for critical safety."
+        },
+        {
+          "icon": "Flame",
+          "title": "Automatic Fire Closing",
+          "description": "Automatically closes during fire emergencies for rapid compartmentalization."
+        },
+        {
+          "icon": "Bell",
+          "title": "Alarm Integration",
+          "description": "Compatible with fire alarm and building management systems."
+        },
+        {
+          "icon": "Layers",
+          "title": "Heavy-Duty Steel",
+          "description": "Manufactured using high-strength galvanized steel components."
+        },
+        {
+          "icon": "Lock",
+          "title": "Smoke & Fire Barrier",
+          "description": "Helps restrict the spread of fire and smoke between building zones."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Engineered for reliable long-term operation with minimal servicing."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Fire Safety Applications",
+      "items": [
+        {
+          "title": "Factories",
+          "image": "/Factory_img.png",
+          "description": "Protect production areas and separate fire zones within industrial facilities."
+        },
+        {
+          "title": "Warehouses",
+          "image": "/Warehouse_img.png",
+          "description": "Prevent fire spread across storage and logistics facilities."
+        },
+        {
+          "title": "Shopping Malls",
+          "image": "/Shopping_Malls.png",
+          "description": "Provide fire compartmentalization for retail and commercial buildings."
+        },
+        {
+          "title": "Hospitals & Public Buildings",
+          "image": "/Hospitals_Public_Buildings.png",
+          "description": "Ensure emergency fire protection in healthcare and public infrastructure."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Industrial Fire Shutter Installation",
+        "image": "/Industrial_Fire_Shutter_Installation.jpg"
+      },
+      {
+        "title": "Warehouse Fire Protection",
+        "image": "/Warehouse_Fire_Shutter.webp"
+      },
+      {
+        "title": "Commercial Fire Shutter",
+        "image": "/Commercial_Fire_Shutter.jpg"
+      },
+      {
+        "title": "Fire Safety Entrance",
+        "image": "/Fire_Safety_Entrance.webp"
+      }
+    ]
+  },
+
+  {
+    "slug": "garage-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Residential & Commercial Series",
+      "title": "Automatic Garage Doors",
+      "description": "Modern sectional garage doors designed for secure, quiet, and space-saving access in residential, commercial, and industrial applications.",
+      "image": "/garage-doors.png"
+    },
+
+    "overview": {
+      "title": "Smart Garage Door Solutions",
+      "image": "/garage-doors.png",
+      "description": "Automatic Garage Doors combine premium aesthetics with reliable automation, offering smooth vertical operation, thermal insulation, and enhanced security. Engineered for residential homes, commercial garages, and industrial facilities, these doors provide long-lasting performance with minimal maintenance requirements.",
+      "highlights": [
+        "Insulated sectional panels for improved thermal efficiency.",
+        "Quiet and smooth motorized operation.",
+        "Remote-controlled access with advanced safety features."
+      ]
+    },
+
+    "features": {
+      "title": "Engineered for Everyday Performance",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Enhanced Security",
+          "description": "Strong locking system provides reliable protection for your property."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Automation",
+          "description": "Remote control operation with optional smart home integration."
+        },
+        {
+          "icon": "Volume2",
+          "title": "Quiet Operation",
+          "description": "Smooth and silent opening with precision-balanced mechanisms."
+        },
+        {
+          "icon": "Layers",
+          "title": "Insulated Panels",
+          "description": "High-quality insulated panels improve energy efficiency."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Durable components ensure long service life with minimal upkeep."
+        },
+        {
+          "icon": "Lock",
+          "title": "Safe & Reliable",
+          "description": "Integrated safety sensors protect users and vehicles during operation."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Residential_Villas.png",
+          "description": "Stylish automated garage doors for modern homes and villas."
+        },
+        {
+          "title": "Apartment Parking",
+          "image": "/Apartment_Parking.png",
+          "description": "Reliable access control for residential parking facilities."
+        },
+        {
+          "title": "Commercial Garages",
+          "image": "/Commercial_Garages.png",
+          "description": "Secure and efficient garage access for commercial buildings."
+        },
+        {
+          "title": "Industrial Workshops",
+          "image": "/Industrial_Workshops.png",
+          "description": "Heavy-duty garage doors for workshops, service centers, and industrial facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Modern Residential Garage",
+        "image": "/Modern_Residential_Garage.webp"
+      },
+      {
+        "title": "Automatic Garage Door",
+        "image": "/Automatic_Garage_Door.webp"
+      },
+      {
+        "title": "Luxury Villa Garage",
+        "image": "/Luxury_Villa_Garage.jpeg"
+      },
+      {
+        "title": "Commercial Garage Entrance",
+        "image": "/Commercial_Garage_Entrance.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "clean-room-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Hygienic Environment Series",
+      "title": "Clean Room Doors",
+      "description": "Precision-engineered clean room doors designed for contamination control, airtight sealing, and reliable performance in controlled environments.",
+      "image": "/Clean-Room-Doors.png"
+    },
+
+    "overview": {
+      "title": "Advanced Clean Room Access Solutions",
+      "image": "/Clean-Room-Doors.png",
+      "description": "Clean Room Doors are specially engineered for pharmaceutical, healthcare, biotechnology, food processing, and laboratory environments. Featuring hygienic materials, flush surfaces, and airtight sealing, these doors help maintain clean room integrity while providing smooth, reliable operation and long-term durability.",
+      "highlights": [
+        "Airtight sealing for contamination control.",
+        "Smooth hygienic surfaces for easy cleaning.",
+        "Compatible with pharmaceutical and healthcare facilities."
+      ]
+    },
+
+    "features": {
+      "title": "Designed for Controlled Environments",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Airtight Sealing",
+          "description": "Maintains pressure differentials and prevents contamination."
+        },
+        {
+          "icon": "Layers",
+          "title": "Hygienic Construction",
+          "description": "Smooth flush surfaces allow quick and easy cleaning."
+        },
+        {
+          "icon": "Lock",
+          "title": "Superior Safety",
+          "description": "Reliable hardware ensures safe and secure operation."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Designed for continuous use with minimal servicing."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Automation Ready",
+          "description": "Compatible with automatic operators and access control systems."
+        },
+        {
+          "icon": "Sparkles",
+          "title": "Cleanroom Compliant",
+          "description": "Ideal for environments requiring high hygiene standards."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Pharmaceutical Plants",
+          "image": "/Pharmaceutical_Plants.png",
+          "description": "Maintains contamination-free manufacturing environments."
+        },
+        {
+          "title": "Hospitals",
+          "image": "/Hospitals.png",
+          "description": "Provides hygienic access for operation theatres and sterile zones."
+        },
+        {
+          "title": "Food Processing",
+          "image": "/Food_Processing.png",
+          "description": "Supports hygiene and temperature-controlled production areas."
+        },
+        {
+          "title": "Laboratories",
+          "image": "/Laboratories.png",
+          "description": "Ensures controlled access for research and testing facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Pharmaceutical Clean Room",
+        "image": "/Pharmaceutical_Cleanroom.avif"
+      },
+      {
+        "title": "Hospital Clean Room Door",
+        "image": "/Hospital_Clean_Room_Door.jpg"
+      },
+      {
+        "title": "Laboratory Entrance",
+        "image": "/Laboratory_Entrance.jpg"
+      },
+      {
+        "title": "Food Processing Facility",
+        "image": "/Food_Processing_Facility.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "emergency-exit-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Safety & Evacuation Series",
+      "title": "Emergency Exit Doors",
+      "description": "Heavy-duty emergency exit doors engineered for safe, reliable, and code-compliant evacuation in commercial and industrial facilities.",
+      "image": "/emergency-exit-doors.png"
+    },
+
+    "overview": {
+      "title": "Reliable Emergency Egress Solutions",
+      "image": "/emergency-exit-doors.png",
+      "description": "Emergency Exit Doors are engineered to provide fast, secure, and dependable emergency evacuation while meeting modern fire safety standards. Built with robust steel construction, panic hardware, and corrosion-resistant finishes, these doors provide enhanced safety, durability, and long-term performance in demanding environments.",
+      "highlights": [
+        "Quick emergency evacuation with panic exit hardware.",
+        "Heavy-duty steel construction for enhanced durability.",
+        "Designed to meet commercial and industrial safety standards."
+      ]
+    },
+
+    "features": {
+      "title": "Built for Maximum Safety",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Fire Safety Compliance",
+          "description": "Designed to meet modern emergency exit and fire safety requirements."
+        },
+        {
+          "icon": "Lock",
+          "title": "Panic Exit Device",
+          "description": "Enables quick and effortless evacuation during emergencies."
+        },
+        {
+          "icon": "Layers",
+          "title": "Heavy-Duty Steel",
+          "description": "High-strength steel construction ensures long service life."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Durable components minimize maintenance requirements."
+        },
+        {
+          "icon": "Shield",
+          "title": "Corrosion Resistant",
+          "description": "Premium finish provides excellent resistance to harsh environments."
+        },
+        {
+          "icon": "Bell",
+          "title": "Alarm Compatible",
+          "description": "Supports integration with fire alarm and access control systems."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Buildings.png",
+          "description": "Safe emergency exits for offices, malls, and business complexes."
+        },
+        {
+          "title": "Hospitals",
+          "image": "/Hospitals_Public_Buildings.png",
+          "description": "Reliable emergency evacuation for healthcare facilities."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Facilities.png",
+          "description": "Ensures worker safety in factories and manufacturing plants."
+        },
+        {
+          "title": "Educational Institutions",
+          "image": "/Educational_Institutions.png",
+          "description": "Provides secure emergency exits for schools, colleges, and universities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Industrial Emergency Exit Door",
+        "image": "/Industrial_Emergency_Exit_Door.webp"
+      },
+      {
+        "title": "Hospital Exit Door",
+        "image": "/Hospital_Exit_Door.jpg"
+      },
+      {
+        "title": "Commercial Emergency Exit",
+        "image": "/Commercial_Emergency_Exit.png"
+      },
+      {
+        "title": "Fire Escape Door",
+        "image": "/Fire_Escape_Door.avif"
+      }
+    ]
+  },
+  {
+    "slug": "self-repairing-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "High-Speed Flex Series",
+      "title": "Self Repairing Doors",
+      "description": "Innovative high-speed self-repairing doors designed to minimize downtime, maximize productivity, and ensure reliable performance in demanding industrial environments.",
+      "image": "/Self_Repairing_Doors.png"
+    },
+
+    "overview": {
+      "title": "Automatic Self-Recovery Door System",
+      "image": "/Self_Repairing_Doors.png",
+      "description": "Self-Repairing Doors feature an advanced flexible curtain system that automatically re-inserts itself into the side guides after accidental impact. Designed for high-traffic industrial facilities, these doors help reduce maintenance costs, improve operational efficiency, and maintain continuous performance with minimal downtime.",
+      "highlights": [
+        "Automatic curtain re-insertion after accidental impact.",
+        "High-speed operation for busy industrial facilities.",
+        "Reduced maintenance and maximum uptime."
+      ]
+    },
+
+    "features": {
+      "title": "Smart Performance Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "High-Speed Operation",
+          "description": "Fast opening and closing cycles improve workflow efficiency."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Self Repairing System",
+          "description": "Curtain automatically returns to its guides after impact."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Reduces service interruptions and maintenance costs."
+        },
+        {
+          "icon": "Layers",
+          "title": "Flexible PVC Curtain",
+          "description": "Durable curtain withstands frequent industrial use."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Automation",
+          "description": "Compatible with sensors, PLCs, and access control systems."
+        },
+        {
+          "icon": "Lock",
+          "title": "Reliable Safety",
+          "description": "Integrated safety devices protect personnel and equipment."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Logistics Centers",
+          "image": "/Logistics_Centers.png",
+          "description": "Continuous high-speed operation for busy logistics facilities."
+        },
+        {
+          "title": "Warehouses",
+          "image": "/Warehouse_img1.png",
+          "description": "Reduces downtime in high-traffic warehouse operations."
+        },
+        {
+          "title": "Manufacturing Plants",
+          "image": "/Factory_img-1.png",
+          "description": "Reliable access for continuous production environments."
+        },
+        {
+          "title": "Distribution Centers",
+          "image": "/Distribution_Centers.png",
+          "description": "Maintains efficient material flow with minimal interruption."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Self Repairing Door in Operation",
+        "image": "/Self_Repairing_Door_Operation.webp"
+      },
+      {
+        "title": "Impact Recovery System",
+        "image": "/Impact_Recovery_System.webp"
+      },
+      {
+        "title": "Warehouse Installation",
+        "image": "/Warehouse_Self_Repairing_Door.webp"
+      },
+      {
+        "title": "Industrial High-Speed Door",
+        "image": "/Industrial_Self_Repairing_Door.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "roll-up-doors",
+    "category": "doors",
+
+    "hero": {
+      "tag": "Industrial Security Series",
+      "title": "Roll Up Doors",
+      "description": "Heavy-duty automatic roll-up doors engineered for secure, space-saving, and reliable access in commercial and industrial facilities.",
+      "image": "/Roll-Up-Doors.png"
+    },
+
+    "overview": {
+      "title": "Reliable Roll-Up Door Solutions",
+      "image": "/Roll_Up_Doors.png",
+      "description": "Roll Up Doors are engineered to provide durable, space-efficient access for warehouses, factories, loading docks, and commercial buildings. Manufactured using high-strength steel or aluminium slats, these doors provide dependable security, smooth operation, and long-lasting performance with minimal maintenance requirements.",
+      "highlights": [
+        "Space-saving vertical rolling design.",
+        "Heavy-duty steel and aluminum construction.",
+        "Smooth motorized operation with enhanced security."
+      ]
+    },
+
+    "features": {
+      "title": "Engineered for Reliability",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "High Security",
+          "description": "Protects industrial and commercial facilities with durable construction."
+        },
+        {
+          "icon": "Layers",
+          "title": "Compact Design",
+          "description": "Vertical roll-up mechanism maximizes available space."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Automatic Operation",
+          "description": "Available with motorized control and remote operation."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Engineered for reliable long-term performance."
+        },
+        {
+          "icon": "Lock",
+          "title": "Weather Protection",
+          "description": "Helps protect interiors from dust, wind, and rain."
+        },
+        {
+          "icon": "Zap",
+          "title": "Smooth Performance",
+          "description": "Quiet and efficient opening and closing operation."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Warehouses",
+          "image": "/Warehouse_img.png",
+          "description": "Secure access for warehouse storage and logistics."
+        },
+        {
+          "title": "Factories",
+          "image": "/Factory_img.png",
+          "description": "Reliable industrial entrances for manufacturing facilities."
+        },
+        {
+          "title": "Loading Bays",
+          "image": "/Roll_Up_Doors.png",
+          "description": "Efficient vehicle access for loading and unloading operations."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Buildings.png",
+          "description": "Secure entrances for retail and commercial properties."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Industrial Roll Up Door",
+        "image": "/Industrial_Roll_Up_Door.jpg"
+      },
+      {
+        "title": "Warehouse Roll Up Door",
+        "image": "/Warehouse_Roll_Up_Door.avif"
+      },
+      {
+        "title": "Commercial Roll Up Entrance",
+        "image": "/Commercial_Roll_Up_Entrance.avif"
+      },
+      {
+        "title": "Loading Bay Roll Up Door",
+        "image": "/Loading_Bay_Roll_Up_Door.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "ventilated-facade-system",
+    "category": "facade",
+
+    "hero": {
+      "tag": "Architectural Facade Series",
+      "title": "Ventilated Facade System",
+      "description": "High-performance rear-ventilated facade systems engineered to deliver superior thermal efficiency, weather protection, modern aesthetics, and long-term durability for contemporary architecture.",
+      "image": "/Ventilated_Facade_System.png"
+    },
+
+    "overview": {
+      "title": "Premium Rear-Ventilated Facade Solutions",
+      "image": "/Ventilated_Facade_System.png",
+      "description": "Rear-ventilated facade systems are among the world's most proven facade construction methods, providing an ideal combination of architectural freedom, thermal performance, durability, and sustainability. Engineered with ventilated air cavities and precision substructures, these facade systems protect buildings from moisture while improving energy efficiency and delivering a premium architectural appearance.",
+      "highlights": [
+        "Rear-ventilated facade construction.",
+        "Excellent thermal and moisture protection.",
+        "Flexible architectural design with premium cladding materials."
+      ]
+    },
+
+    "features": {
+      "title": "Engineered for Modern Architecture",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Weather Protection",
+          "description": "Ventilated facade design protects the building envelope against rain, wind, and environmental exposure."
+        },
+        {
+          "icon": "Layers",
+          "title": "Rear Ventilation",
+          "description": "Continuous ventilation cavity efficiently manages moisture while improving long-term facade performance."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Energy Efficiency",
+          "description": "Enhances thermal insulation and contributes to reduced building energy consumption."
+        },
+        {
+          "icon": "Settings",
+          "title": "Flexible Design",
+          "description": "Supports a wide range of architectural layouts, joint patterns, and premium facade finishes."
+        },
+        {
+          "icon": "Lock",
+          "title": "Durable Construction",
+          "description": "Engineered with robust aluminium and steel substructures for long service life."
+        },
+        {
+          "icon": "Zap",
+          "title": "Premium Aesthetics",
+          "description": "Creates elegant contemporary building facades with clean lines and outstanding visual appeal."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Buildings_Facade.png",
+          "description": "Modern ventilated facade systems for offices, business parks, and commercial developments."
+        },
+        {
+          "title": "Corporate Towers",
+          "image": "/Corporate_Towers.png",
+          "description": "Premium architectural cladding solutions designed for high-rise corporate buildings."
+        },
+        {
+          "title": "Metro & Railway Stations",
+          "image": "/public/image(1499).png",
+          "description": "Durable rear-ventilated facade systems for transportation and public infrastructure."
+        },
+        {
+          "title": "Airports & Public Infrastructure",
+          "image": "/Airport_Public_Infrastructure.png",
+          "description": "Weather-resistant facade solutions engineered for airports, terminals, and public facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Commercial Ventilated Facade",
+        "image": "/Commercial_Ventilated_Facade.jpg"
+      },
+      {
+        "title": "Corporate Building Facade",
+        "image": "/Corporate_Building_Facade.jpeg"
+      },
+      {
+        "title": "Modern Ventilated Cladding",
+        "image": "/Modern_Ventilated_Cladding.webp"
+      },
+      {
+        "title": "Architectural Facade System",
+        "image": "/Architectural_Facade_System.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "curtain-wall-system",
+    "category": "facade",
+
+    "hero": {
+      "tag": "Architectural Facade Series",
+      "title": "Curtain Wall System",
+      "description": "High-performance aluminium curtain wall systems designed to deliver exceptional transparency, energy efficiency, structural performance, and modern architectural aesthetics for commercial and high-rise buildings.",
+      "image": "/Curtain_Wall_System.png"
+    },
+
+    "overview": {
+      "title": "Advanced Curtain Wall Solutions",
+      "image": "/Curtain_Wall_System.png",
+      "description": "Curtain Wall Systems provide lightweight, non-load-bearing exterior building envelopes that combine aluminium framing with high-performance glazing. Engineered for maximum daylight, thermal insulation, weather resistance, and architectural flexibility, these systems create elegant building facades while ensuring long-term durability and energy-efficient performance.",
+      "highlights": [
+        "Lightweight aluminium framing system.",
+        "High-performance glazing for energy efficiency.",
+        "Elegant modern facade with maximum natural daylight."
+      ]
+    },
+
+    "features": {
+      "title": "Engineered for Modern Buildings",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Weather Resistance",
+          "description": "Designed to provide superior protection against wind, rain, and environmental conditions."
+        },
+        {
+          "icon": "Layers",
+          "title": "High-Performance Glazing",
+          "description": "Supports insulated and laminated glass solutions for improved thermal and acoustic performance."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Energy Efficient",
+          "description": "Reduces heat transfer while maximizing natural daylight for sustainable building performance."
+        },
+        {
+          "icon": "Settings",
+          "title": "Design Flexibility",
+          "description": "Customizable profiles, glass options, and facade configurations to suit modern architecture."
+        },
+        {
+          "icon": "Lock",
+          "title": "Structural Reliability",
+          "description": "Precision-engineered aluminium framing delivers long-term structural stability and durability."
+        },
+        {
+          "icon": "Zap",
+          "title": "Contemporary Appearance",
+          "description": "Creates sleek, transparent facades that enhance the visual appeal of commercial buildings."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Buildings_Facade.png",
+          "description": "Modern ventilated facade systems for offices, business parks, and commercial developments."
+        },
+        {
+          "title": "Corporate Towers",
+          "image": "/Corporate_Towers.png",
+          "description": "Premium architectural cladding solutions designed for high-rise corporate buildings."
+        },
+        {
+          "title": "Metro & Railway Stations",
+          "image": "/public/image(1499).png",
+          "description": "Durable rear-ventilated facade systems for transportation and public infrastructure."
+        },
+        {
+          "title": "Airports & Public Infrastructure",
+          "image": "/Airport_Public_Infrastructure.png",
+          "description": "Weather-resistant facade solutions engineered for airports, terminals, and public facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Commercial Glass Curtain Wall",
+        "image": "/Commercial_Glass_Curtain_Wall.jpeg"
+      },
+      {
+        "title": "Corporate Office Facade",
+        "image": "/Corporate_Office_Facade.avif"
+      },
+      {
+        "title": "High-Rise Curtain Wall",
+        "image": "/High_Rise_Curtain_Wall.webp"
+      },
+      {
+        "title": "Modern Architectural Glass Facade",
+        "image": "/Modern_Architectural_Glass_Facade.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "metal-cladding-system",
+    "category": "facade",
+
+    "hero": {
+      "tag": "Architectural Facade Series",
+      "title": "Metal Cladding System",
+      "description": "Premium metal cladding systems engineered to provide exceptional weather protection, architectural flexibility, and long-lasting performance for modern commercial and industrial buildings.",
+      "image": "/omr-img3.png"
+    },
+
+    "overview": {
+      "title": "High-Performance Metal Cladding Solutions",
+      "image": "/omr-img3.png",
+      "description": "Metal Cladding Systems combine durable aluminium and metal panels with precision-engineered support structures to create modern, high-performance building envelopes. Designed for outstanding weather resistance, thermal efficiency, and architectural versatility, these systems enhance building aesthetics while providing reliable long-term protection with minimal maintenance.",
+      "highlights": [
+        "Durable aluminium and metal panel systems.",
+        "Excellent weather resistance and façade protection.",
+        "Modern architectural appearance with flexible design options."
+      ]
+    },
+
+    "features": {
+      "title": "Built for Performance",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Superior Weather Protection",
+          "description": "Protects buildings from rain, wind, UV exposure, and harsh environmental conditions."
+        },
+        {
+          "icon": "Layers",
+          "title": "Premium Metal Finishes",
+          "description": "Available in a wide range of colours, textures, and architectural finishes."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Thermal Performance",
+          "description": "Supports energy-efficient building envelopes when combined with insulated facade systems."
+        },
+        {
+          "icon": "Settings",
+          "title": "Design Flexibility",
+          "description": "Custom panel sizes, profiles, and installation systems to suit modern architectural concepts."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Corrosion-resistant materials ensure long service life with minimal maintenance requirements."
+        },
+        {
+          "icon": "Zap",
+          "title": "Long-Term Durability",
+          "description": "Engineered to deliver reliable structural performance and lasting architectural value."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Metal_Cladding.png",
+          "description": "Modern exterior cladding solutions for offices, shopping centres, and commercial developments."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Metal_Cladding.png",
+          "description": "Durable façade systems for factories, warehouses, and manufacturing facilities."
+        },
+        {
+          "title": "Airports & Public Infrastructure",
+          "image": "/Airport_Metal_Cladding.jpg",
+          "description": "Architectural metal cladding for airports, railway stations, and public infrastructure projects."
+        },
+        {
+          "title": "Educational & Healthcare Buildings",
+          "image": "/Healthcare_Education_Cladding.jpg",
+          "description": "Contemporary cladding solutions for schools, universities, hospitals, and institutional buildings."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Modern Metal Cladding Facade",
+        "image": "/Modern_Metal_Cladding_Facade.jpg"
+      },
+      {
+        "title": "Commercial Aluminium Cladding",
+        "image": "/Commercial_Aluminium_Cladding.webp"
+      },
+      {
+        "title": "Architectural Metal Panels",
+        "image": "/Architectural_Metal_Panels.webp"
+      },
+      {
+        "title": "Premium Building Cladding",
+        "image": "/Premium_Building_Cladding.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "architectural-glazing",
+    "category": "facade",
+
+    "hero": {
+      "tag": "Architectural Facade Series",
+      "title": "Architectural Glazing",
+      "description": "Advanced architectural glazing systems engineered to create transparent, elegant, and energy-efficient building envelopes with exceptional structural performance and contemporary aesthetics.",
+      "image": "/omeras img 3.png"
+    },
+
+    "overview": {
+      "title": "Premium Architectural Glazing Solutions",
+      "image": "/omeras img 3.png",
+      "description": "Architectural Glazing Systems combine high-performance glass with precision-engineered aluminium and structural support systems to create visually striking building facades. Designed for maximum transparency, natural daylight, thermal efficiency, and weather resistance, these glazing solutions enhance modern architecture while ensuring long-term durability and safety.",
+      "highlights": [
+        "Structural and spider glazing systems.",
+        "Maximum transparency with abundant natural daylight.",
+        "Energy-efficient, durable, and weather-resistant façade solutions."
+      ]
+    },
+
+    "features": {
+      "title": "Designed for Modern Architecture",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "High Structural Strength",
+          "description": "Engineered glazing systems provide excellent stability and long-term structural reliability."
+        },
+        {
+          "icon": "Layers",
+          "title": "Maximum Transparency",
+          "description": "Large glass panels create seamless façades with uninterrupted exterior views."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Energy Efficient",
+          "description": "High-performance insulated glazing improves thermal comfort while reducing energy consumption."
+        },
+        {
+          "icon": "Settings",
+          "title": "Architectural Flexibility",
+          "description": "Suitable for structural glazing, spider glazing, skylights, atriums, and custom glass façades."
+        },
+        {
+          "icon": "Lock",
+          "title": "Weather Resistance",
+          "description": "Designed to withstand wind loads, water penetration, and harsh environmental conditions."
+        },
+        {
+          "icon": "Zap",
+          "title": "Contemporary Design",
+          "description": "Creates elegant glass façades that enhance the appearance and value of modern buildings."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Metal_Cladding.png",
+          "description": "Modern exterior cladding solutions for offices, shopping centres, and commercial developments."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Metal_Cladding.png",
+          "description": "Durable façade systems for factories, warehouses, and manufacturing facilities."
+        },
+        {
+          "title": "Airports & Public Infrastructure",
+          "image": "/Airport_Metal_Cladding.jpg",
+          "description": "Architectural metal cladding for airports, railway stations, and public infrastructure projects."
+        },
+        {
+          "title": "Educational & Healthcare Buildings",
+          "image": "/Healthcare_Education_Cladding.jpg",
+          "description": "Contemporary cladding solutions for schools, universities, hospitals, and institutional buildings."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Structural Glass Facade",
+        "image": "/Structural_Glass_Facade.webp"
+      },
+      {
+        "title": "Spider Glazing System",
+        "image": "/Spider_Glazing_System.jpg"
+      },
+      {
+        "title": "Commercial Glass Building",
+        "image": "/Commercial_Glass_Building.avif"
+      },
+      {
+        "title": "Modern Architectural Glazing",
+        "image": "/Industrial_Metal_Cladding.png"
+      }
+    ]
+  },
+  {
+    "slug": "wired-home-automation",
+    "category": "home-automation",
+
+    "hero": {
+      "tag": "ELKO EP iNELS BUS Series",
+      "title": "Wired Home Automation",
+      "description": "Professional wired home automation powered by ELKO EP iNELS BUS technology, delivering centralized control, exceptional reliability, seamless integration, and intelligent management of lighting, climate, security, shading, and energy systems.",
+      "image": "/elkoep_img-wried.png"
+    },
+
+    "overview": {
+      "title": "Professional Wired Smart Home Solutions",
+      "image": "/image.png",
+      "description": "The ELKO EP iNELS BUS system is a professional wired automation platform designed for new homes, luxury villas, commercial buildings, and large-scale projects. A dedicated communication BUS connects sensors, controllers, and actuators to a centralized control unit, enabling intelligent management of lighting, HVAC, curtains, blinds, security, energy monitoring, and third-party systems for maximum comfort, efficiency, and reliability.",
+
+      "highlights": [
+        "Centralized BUS-based smart home automation.",
+        "Scalable architecture for villas and commercial projects.",
+        "Seamless integration with lighting, HVAC, security, energy management, and third-party systems."
+      ]
+    },
+
+    "features": {
+      "title": "Intelligent Building Automation",
+      "items": [
+        {
+          "icon": "Cpu",
+          "title": "Centralized Control",
+          "description": "All building functions are managed through a reliable BUS network and central controller."
+        },
+        {
+          "icon": "Zap",
+          "title": "Smart Lighting",
+          "description": "Control lighting, dimming, scenes, and schedules throughout the property."
+        },
+        {
+          "icon": "Settings",
+          "title": "Climate Management",
+          "description": "Automate heating, cooling, ventilation, and room temperature for maximum comfort and energy savings."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Advanced Security",
+          "description": "Integrates CCTV, motion sensors, alarms, video intercoms, and access control into one intelligent platform."
+        },
+        {
+          "icon": "Layers",
+          "title": "Third-Party Integration",
+          "description": "Supports DALI, Modbus, MQTT, IP communication, solar systems, BMS, and other smart technologies."
+        },
+        {
+          "icon": "Lock",
+          "title": "Remote Access",
+          "description": "Control lighting, blinds, HVAC, gates, and security remotely using the iNELS mobile application."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Luxury Villas",
+          "image": "/Luxury_Villa_Automation.png",
+          "description": "Complete smart home automation with centralized control of lighting, climate, curtains, security, and entertainment."
+        },
+        {
+          "title": "Premium Residences",
+          "image": "/Premium_Residences_img.png",
+          "description": "Reliable wired automation for apartments, penthouses, and modern residential developments."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Smart_Homes.png",
+          "description": "Intelligent building management for offices, business centres, and commercial facilities."
+        },
+        {
+          "title": "Luxury Hotels",
+          "image": "/Hotels_img.png",
+          "description": "Integrated automation for guest comfort, energy optimization, lighting, HVAC, and centralized monitoring."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Luxury Villa Automation",
+        "image": "/Luxury_Villa_Automation.webp"
+      },
+      {
+        "title": "Smart Living Room Control",
+        "image": "/Smart_Living_Room_Control.jpg"
+      },
+      {
+        "title": "Hotels Room Controls",
+        "image": "/Hotels_room_img.png"
+      },
+      {
+        "title": "Centralized Home Automation",
+        "image": "/Centralized_Home_Automation.png"
+      }
+    ]
+  },
+  {
+    "slug": "wireless-home-automation",
+    "category": "home-automation",
+
+    "hero": {
+      "tag": "ELKO EP iNELS RF Series",
+      "title": "Wireless Home Automation",
+      "description": "Smart wireless home automation powered by ELKO EP iNELS RF technology, offering flexible installation, intelligent control, and seamless management of lighting, climate, shading, security, and electrical appliances without additional wiring.",
+      "image": "/Wireless_Home_Automation.png"
+    },
+
+    "overview": {
+      "title": "Flexible Wireless Smart Home Solutions",
+      "image": "/Wireless_Home_Automation_img.png",
+      "description": "The ELKO EP iNELS RF wireless automation system is designed for existing homes, apartments, renovations, and retrofit projects where new wiring is impractical. Using reliable RF communication, the system enables intelligent control of lighting, blinds, heating, cooling, electrical appliances, security devices, and energy management through mobile applications, touch panels, or voice assistants while allowing future expansion at any time.",
+      "highlights": [
+        "Wireless installation with minimal renovation.",
+        "Ideal for existing homes and retrofit projects.",
+        "Remote control via smartphone, tablet, and voice assistants."
+      ]
+    },
+
+    "features": {
+      "title": "Smart Wireless Living",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Wireless Installation",
+          "description": "Quick installation without additional wiring, making it ideal for renovations and occupied homes."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Device Control",
+          "description": "Control lighting, blinds, curtains, HVAC, and electrical appliances from a single platform."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Integrated Security",
+          "description": "Supports motion sensors, alarms, door sensors, cameras, and smart security scenarios."
+        },
+        {
+          "icon": "Layers",
+          "title": "Expandable System",
+          "description": "Easily add new smart devices, rooms, and automation functions whenever required."
+        },
+        {
+          "icon": "Settings",
+          "title": "Automation & Scheduling",
+          "description": "Create custom scenes, schedules, timers, and automation routines for everyday comfort."
+        },
+        {
+          "icon": "Lock",
+          "title": "Remote Access",
+          "description": "Monitor and control your home securely from anywhere using the iNELS mobile application."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Luxury Villas",
+          "image": "/Luxury_Villa_Automation.png",
+          "description": "Complete smart home automation with centralized control of lighting, climate, curtains, and entertainment."
+        },
+        {
+          "title": "Premium Residences",
+          "image": "/Premium_Residences_img.png",
+          "description": "Reliable wired automation for apartments, penthouses, and modern residential developments."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Smart_Homes.png",
+          "description": "Intelligent building management for offices, business centres, and commercial facilities."
+        },
+        {
+          "title": "Luxury Hotels",
+          "image": "/Hotels_img.png",
+          "description": "Integrated automation for guest comfort, energy optimization, lighting, HVAC, and centralized monitoring."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Wireless Smart Living Room",
+        "image": "/Wireless_Smart_Living_Room.png"
+      },
+      {
+        "title": "Mobile App Control",
+        "image": "/Wireless_Mobile_Control.png"
+      },
+      {
+        "title": "Smart Home Lighting",
+        "image": "/Wireless_Smart_Lighting.png"
+      },
+      {
+        "title": "Connected Wireless Home",
+        "image": "/Connected_Wireless_Home.png"
+      }
+    ]
+  },
+  {
+    "slug": "hotel-automation",
+    "category": "home-automation",
+
+    "hero": {
+      "tag": "ELKO EP Hospitality Series",
+      "title": "Hotel Automation",
+      "description": "Intelligent hotel automation powered by ELKO EP iNELS technology, delivering smart guest room management, energy optimization, lighting control, HVAC automation, and centralized hotel operations for modern hospitality projects.",
+      "image": "/Hotel_Automation.png"
+    },
+
+    "overview": {
+      "title": "Complete Hotel Automation Solutions",
+      "image": "/Hotel_Automation.png",
+      "description": "ELKO EP Hotel Automation solutions provide a comprehensive platform for intelligent hotel management. The system integrates guest room automation, lighting, HVAC, access control, curtain control, energy monitoring, and centralized supervision to enhance guest comfort while improving operational efficiency and reducing energy consumption. Designed for hotels, resorts, serviced apartments, and hospitality developments, the solution delivers a premium guest experience with reliable building automation.",
+      "highlights": [
+        "Smart guest room management and automation.",
+        "Integrated lighting, HVAC, curtain, and access control.",
+        "Centralized monitoring with intelligent energy management."
+      ]
+    },
+
+    "features": {
+      "title": "Designed for Modern Hospitality",
+      "items": [
+        {
+          "icon": "Cpu",
+          "title": "Guest Room Automation",
+          "description": "Automate lighting, curtains, climate control, and room functions to enhance guest comfort."
+        },
+        {
+          "icon": "Zap",
+          "title": "Energy Management",
+          "description": "Optimize electricity consumption through occupancy detection and intelligent energy-saving scenarios."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Access Control",
+          "description": "Integrates key card systems, electronic door locks, and room occupancy management."
+        },
+        {
+          "icon": "Settings",
+          "title": "Centralized Hotel Management",
+          "description": "Monitor and manage guest rooms, common areas, and technical systems from a central platform."
+        },
+        {
+          "icon": "Layers",
+          "title": "Integrated Building Systems",
+          "description": "Seamlessly connects lighting, HVAC, blinds, security systems, and third-party hotel technologies."
+        },
+        {
+          "icon": "Lock",
+          "title": "Premium Guest Experience",
+          "description": "Create personalized room scenes and intelligent automation that improve comfort and convenience."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Luxury Villas",
+          "image": "/Luxury_Villa_Automation.png",
+          "description": "Complete smart home automation with centralized control of lighting, climate, curtains, and entertainment."
+        },
+        {
+          "title": "Premium Residences",
+          "image": "/Premium_Residences_img.png",
+          "description": "Reliable wired automation for apartments, penthouses, and modern residential developments."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Smart_Homes.png",
+          "description": "Intelligent building management for offices, business centres, and commercial facilities."
+        },
+        {
+          "title": "Luxury Hotels",
+          "image": "/Hotels_img.png",
+          "description": "Integrated automation for guest comfort, energy optimization, lighting, HVAC, and centralized monitoring."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Luxury Hotel Room Automation",
+        "image": "/Wireless_Smart_Lighting.png"
+      },
+      {
+        "title": "Smart Hotel Room Control",
+        "image": "/Smart_Hotel_Room_Control.png"
+      },
+      {
+        "title": "Heating Management",
+        "image": "/Hotel_Energy_Management.png"
+      },
+      {
+        "title": "Centralized Hotel Automation",
+        "image": "/Centralized_Hotel_Automation.png"
+      }
+    ]
+  },
+  {
+    "slug": "sliding-gates",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "GIBIDI Entrance Automation",
+      "title": "Sliding Gates",
+      "description": "Reliable automatic sliding gate systems designed for secure, smooth, and efficient vehicle access across residential, commercial, and industrial properties.",
+      "image": "/Sliding_Gates.png"
+    },
+
+    "overview": {
+      "title": "Reliable Sliding Gate Solutions",
+      "image": "/Sliding_Gates.png",
+      "description": "Sliding Gate systems provide secure and space-efficient entrance automation for a wide range of applications. Powered by advanced electromechanical operators, they deliver smooth operation, dependable performance, and enhanced safety while requiring minimal maintenance.",
+      "highlights": [
+        "Smooth and reliable gate movement.",
+        "Space-saving sliding operation.",
+        "Suitable for residential, commercial, and industrial entrances."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Secure Access",
+          "description": "Provides safe and controlled vehicle entry."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Automatic Operation",
+          "description": "Motorized operation with remote and access control compatibility."
+        },
+        {
+          "icon": "Layers",
+          "title": "Space Efficient",
+          "description": "Sliding design eliminates the swing area required by conventional gates."
+        },
+        {
+          "icon": "Settings",
+          "title": "Reliable Performance",
+          "description": "Designed for smooth daily operation with minimal maintenance."
+        },
+        {
+          "icon": "Lock",
+          "title": "Safety Features",
+          "description": "Compatible with photocells, safety devices, and obstacle detection."
+        },
+        {
+          "icon": "Zap",
+          "title": "Heavy-Duty Options",
+          "description": "Available for residential, commercial, and industrial applications."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Residential_Sliding_Gate.jpeg",
+          "description": "Secure automated entrances for homes and villas."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Sliding_Gate.jpeg",
+          "description": "Controlled access for offices and business facilities."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Sliding_Gate.jpg",
+          "description": "Heavy-duty entrance automation for factories and warehouses."
+        },
+        {
+          "title": "Residential Communities",
+          "image": "/Community_Sliding_Gate.png",
+          "description": "Automated entry systems for gated communities and townships."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Residential Sliding Gate",
+        "image": "/Residential_Sliding_Gate_Gallery.jpeg"
+      },
+      {
+        "title": "Commercial Sliding Gate",
+        "image": "/Commercial_Sliding_Gate_Gallery.jpg"
+      },
+      {
+        "title": "Sliding Gate",
+        "image": "/Industrial_Sliding_Gate_Gallery.png"
+      },
+      {
+        "title": "Automatic Sliding Entrance",
+        "image": "/Automatic_Sliding_Entrance.webp"
+      }
+    ]
+  },
+  {
+    "slug": "telescopic-sliding-gates",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "GIBIDI Entrance Automation",
+      "title": "Telescopic Sliding Gates",
+      "description": "Automatic telescopic sliding gate systems designed to maximize clear opening where side stacking space is limited, delivering smooth, secure, and reliable operation.",
+      "image": "/Telescopic_Sliding_Gates.jpg"
+    },
+
+    "overview": {
+      "title": "Efficient Telescopic Sliding Gate Solutions",
+      "image": "/Telescopic_Sliding_Gates.jpg",
+      "description": "Telescopic Sliding Gates are ideal for entrances with limited side space. Multiple gate panels slide simultaneously to provide a wider opening while occupying significantly less stacking area than conventional sliding gates. Engineered for smooth movement, reliable automation, and long-term performance.",
+      "highlights": [
+        "Ideal for restricted side space.",
+        "Multiple synchronized sliding panels.",
+        "Smooth, secure, and reliable automation."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Layers",
+          "title": "Space Saving Design",
+          "description": "Provides maximum clear opening with minimal side stacking space."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Synchronized Movement",
+          "description": "Multiple gate leaves operate together for smooth opening and closing."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Reliable Automation",
+          "description": "Motorized operation designed for consistent daily performance."
+        },
+        {
+          "icon": "Settings",
+          "title": "Low Maintenance",
+          "description": "Engineered for dependable operation with minimal servicing."
+        },
+        {
+          "icon": "Lock",
+          "title": "Enhanced Safety",
+          "description": "Compatible with photocells, safety edges, and obstacle detection systems."
+        },
+        {
+          "icon": "Zap",
+          "title": "Versatile Applications",
+          "description": "Suitable for residential, commercial, and industrial entrances."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Residential_Telescopic_Gate.png",
+          "description": "Space-efficient automated entrances for homes and villas."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Telescopic_Gate.webp",
+          "description": "Reliable access control for offices and commercial facilities."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Telescopic_Gate.webp",
+          "description": "Efficient vehicle access where entrance space is limited."
+        },
+        {
+          "title": "Residential Communities",
+          "image": "/Community_Telescopic_Gate.png",
+          "description": "Automated entrance systems for gated communities and apartments."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Modern Telescopic Sliding Gate",
+        "image": "/Modern_Telescopic_Sliding_Gate.webp"
+      },
+      {
+        "title": "Commercial Telescopic Gate",
+        "image": "/Commercial_Telescopic_Gate_Gallery.avif"
+      },
+      {
+        "title": "Industrial Telescopic Entrance",
+        "image": "/Industrial_Telescopic_Entrance.webp"
+      },
+      {
+        "title": "Automatic Telescopic Gate",
+        "image": "/Automatic_Telescopic_Gate.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "retractable-sliding-gates",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "GIBIDI Entrance Automation",
+      "title": "Retractable Sliding Gates",
+      "description": "Automatic retractable sliding gate systems designed to provide secure access while maximizing space efficiency for residential, commercial, and industrial entrances.",
+      "image": "/Retractable_Sliding_Gates.png"
+    },
+
+    "overview": {
+      "title": "Space-Saving Retractable Gate Solutions",
+      "image": "/Retractable_Sliding_Gates.png",
+      "description": "Retractable Sliding Gates feature a folding and sliding mechanism that minimizes the space required for gate operation. They provide reliable access control, smooth automation, and an ideal solution for locations where conventional sliding or swing gates are not practical.",
+      "highlights": [
+        "Compact retractable sliding design.",
+        "Smooth and reliable automatic operation.",
+        "Ideal for entrances with limited space."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Layers",
+          "title": "Compact Operation",
+          "description": "Retractable design minimizes the space required for gate movement."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Automatic Control",
+          "description": "Compatible with remote controls, access systems, and automation devices."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Secure Access",
+          "description": "Provides controlled vehicle entry with reliable automation."
+        },
+        {
+          "icon": "Settings",
+          "title": "Smooth Performance",
+          "description": "Engineered for quiet and dependable daily operation."
+        },
+        {
+          "icon": "Lock",
+          "title": "Safety Integration",
+          "description": "Supports photocells, safety sensors, and obstacle detection."
+        },
+        {
+          "icon": "Zap",
+          "title": "Low Maintenance",
+          "description": "Durable construction designed for long service life with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Residential_Retractable_Gate.jpg",
+          "description": "Space-saving automated entrances for homes and villas."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Retractable_Gate.webp",
+          "description": "Secure access control for offices and commercial facilities."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Retractable_Gate.jpg",
+          "description": "Reliable automated access for factories and warehouses."
+        },
+        {
+          "title": "Parking Entrances",
+          "image": "/Parking_Retractable_Gate.jpg",
+          "description": "Compact entrance solutions for parking areas and restricted spaces."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Modern Retractable Sliding Gate",
+        "image": "/Modern_Retractable_Sliding_Gate.jpeg"
+      },
+      {
+        "title": "Commercial Retractable Gate",
+        "image": "/Commercial_Retractable_Gate_Gallery.jpg"
+      },
+      {
+        "title": "Industrial Retractable Entrance",
+        "image": "/Industrial_Retractable_Entrance.jpg"
+      },
+      {
+        "title": "Automatic Retractable Gate",
+        "image": "/Automatic_Retractable_Gate.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "swing-gates",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "GIBIDI Entrance Automation",
+      "title": "Swing Gates",
+      "description": "Automatic swing gate systems designed to provide secure, smooth, and reliable entrance automation for residential, commercial, and institutional properties.",
+      "image": "/Swing_Gates.jpg"
+    },
+
+    "overview": {
+      "title": "Reliable Swing Gate Solutions",
+      "image": "/Swing_Gates.jpg",
+      "description": "Swing Gate automation systems are designed for single and double-leaf gates, delivering smooth and quiet operation with dependable performance. Suitable for new installations and existing gates, these systems provide secure vehicle access while maintaining the aesthetics of the entrance.",
+      "highlights": [
+        "Suitable for single and double swing gates.",
+        "Smooth and quiet motorized operation.",
+        "Reliable solution for residential and commercial entrances."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Secure Access",
+          "description": "Provides safe and controlled vehicle entry with automated operation."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Automatic Operation",
+          "description": "Compatible with remote controls, keypads, and access control systems."
+        },
+        {
+          "icon": "Layers",
+          "title": "Single & Double Gates",
+          "description": "Suitable for both single-leaf and double-leaf swing gate installations."
+        },
+        {
+          "icon": "Settings",
+          "title": "Quiet Performance",
+          "description": "Engineered for smooth and low-noise operation during daily use."
+        },
+        {
+          "icon": "Lock",
+          "title": "Safety Integration",
+          "description": "Supports photocells, safety devices, and obstacle detection systems."
+        },
+        {
+          "icon": "Zap",
+          "title": "Durable Design",
+          "description": "Built for reliable long-term operation with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Automatic_Sliding_Entrance.webp",
+          "description": "Elegant automated entrances for villas and private residences."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Residential_Telescopic_Gate.png",
+          "description": "Secure access control for offices and commercial facilities."
+        },
+        {
+          "title": "Institutional Properties",
+          "image": "/Industrial_Sliding_Gate_Gallery.png",
+          "description": "Reliable entrance automation for schools, hospitals, and campuses."
+        },
+        {
+          "title": "Residential Communities",
+          "image": "/Community_Swing_Gate.webp",
+          "description": "Automated entrance solutions for gated communities and housing societies."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Modern Swing Gate",
+        "image": "/Modern_Swing_Gate.webp"
+      },
+      {
+        "title": "Residential Swing Gate",
+        "image": "/Residential_Swing_Gate_Gallery.avif"
+      },
+      {
+        "title": "Commercial Swing Entrance",
+        "image": "/Commercial_Swing_Entrance.jpeg"
+      },
+      {
+        "title": "Automatic Swing Gate",
+        "image": "/Automatic_Swing_Gate.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "platform-screen-doors",
+    "category": "mass-transit-system",
+
+    "hero": {
+      "tag": "Mass Transit Safety Systems",
+      "title": "Platform Screen Doors",
+      "description": "Advanced Platform Screen Door (PSD) systems designed to improve passenger safety, optimize train operations, and provide seamless platform access in modern metro and urban rail networks.",
+      "image": "/Platform_Screen_Doors.png"
+    },
+
+    "overview": {
+      "title": "Advanced Platform Screen Door Solutions",
+      "image": "/Platform_Screen_Doors.png",
+      "description": "Platform Screen Door (PSD) systems create a secure barrier between passengers and railway tracks, allowing doors to synchronize with arriving trains for safe boarding and alighting. Designed for high-frequency metro and rapid transit networks, PSD systems improve passenger safety, enhance operational efficiency, support climate control, and contribute to reliable station operations.",
+      "highlights": [
+        "Improves passenger safety and platform security.",
+        "Synchronizes with train door operations.",
+        "Enhances station efficiency and environmental control."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Passenger Safety",
+          "description": "Creates a physical safety barrier that prevents accidental access to the track area."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Train Synchronization",
+          "description": "Precisely coordinates door operation with arriving and departing trains."
+        },
+        {
+          "icon": "Layers",
+          "title": "Platform Security",
+          "description": "Helps reduce unauthorized track access and enhances passenger management."
+        },
+        {
+          "icon": "Settings",
+          "title": "Reliable Operation",
+          "description": "Designed for continuous operation in high-traffic metro environments."
+        },
+        {
+          "icon": "Lock",
+          "title": "Energy Efficiency",
+          "description": "Supports platform air-conditioning by reducing air exchange between tunnels and stations."
+        },
+        {
+          "icon": "Zap",
+          "title": "Low Maintenance",
+          "description": "Engineered for long service life with dependable performance and simplified maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Metro Stations",
+          "image": "/Metro_Station_PSD.jpeg",
+          "description": "Passenger safety systems for underground and elevated metro stations."
+        },
+        {
+          "title": "Urban Rail Transit",
+          "image": "/Urban_Rail_PSD.jpg",
+          "description": "Platform safety solutions for modern urban rail and rapid transit systems."
+        },
+        {
+          "title": "Airport Rail Links",
+          "image": "/Airport_Rail_PSD.jpeg",
+          "description": "Reliable platform protection for airport metro and rail connections."
+        },
+        {
+          "title": "High-Speed Rail Stations",
+          "image": "/High_Speed_Rail_PSD.webp",
+          "description": "Platform access control systems for high-capacity railway terminals."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Metro Platform Screen Doors",
+        "image": "/Metro_Platform_Screen_Doors.jpg"
+      },
+      {
+        "title": "Underground Metro Station",
+        "image": "/Underground_Metro_PSD.jpg"
+      },
+      {
+        "title": "Automatic Platform Doors",
+        "image": "/Automatic_Platform_Doors.jpg"
+      },
+      {
+        "title": "Modern Transit Platform",
+        "image": "/Modern_Transit_Platform.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "automated-louvered-roof",
+    "category": "smartroof",
+
+    "hero": {
+      "tag": "Outdoor Living Solutions",
+      "title": "Automated Louvered Roof",
+      "description": "Motorized aluminium louver roof systems designed to provide adjustable sunlight, natural ventilation, and reliable weather protection for outdoor spaces.",
+      "image": "/Automated_Louvered_Roof.png"
+    },
+
+    "overview": {
+      "title": "Intelligent Louvered Roof Systems",
+      "image": "/Automated_Louvered_Roof.png",
+      "description": "Automated Louvered Roof systems feature motorized aluminium louvers that rotate to control sunlight, airflow, and rain protection. Designed for year-round outdoor comfort, they combine modern aesthetics with durable construction and reliable automated operation.",
+      "highlights": [
+        "Adjustable aluminium louvers.",
+        "Control of sunlight, ventilation, and rain protection.",
+        "Modern design with low maintenance."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Motorized Louvers",
+          "description": "Adjust louver angles for precise control of sunlight and shade."
+        },
+        {
+          "icon": "Layers",
+          "title": "Weather Protection",
+          "description": "Provides protection from rain while maintaining outdoor comfort."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Control",
+          "description": "Compatible with remote controls and smart home automation."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Durable Construction",
+          "description": "Manufactured from high-quality aluminium for long service life."
+        },
+        {
+          "icon": "Settings",
+          "title": "Natural Ventilation",
+          "description": "Optimizes airflow by adjusting the louver position."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Designed for reliable operation with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Villa_Louvered_Roof.jpeg",
+          "description": "Modern outdoor living spaces for villas and private residences."
+        },
+        {
+          "title": "Hotels & Resorts",
+          "image": "/Hotel_Louvered_Roof.jpg",
+          "description": "Comfortable outdoor dining and lounge areas."
+        },
+        {
+          "title": "Restaurants & Cafés",
+          "image": "/Restaurant_Louvered_Roof.jpg",
+          "description": "Weather-protected seating areas with adjustable shade."
+        },
+        {
+          "title": "Terraces & Patios",
+          "image": "/Terrace_Louvered_Roof.avif",
+          "description": "Flexible roof solutions for terraces, patios, and gardens."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Luxury Louvered Roof",
+        "image": "/Luxury_Louvered_Roof.jpeg"
+      },
+      {
+        "title": "Villa Outdoor Roof",
+        "image": "/Villa_Louvered_Roof.jpeg"
+      },
+      {
+        "title": "Restaurant Pergola",
+        "image": "/Restaurant_Pergola.webp"
+      },
+      {
+        "title": "Motorized Aluminium Louvers",
+        "image": "/Motorized_Aluminium_Louvers.webp"
+      }
+    ]
+  },
+  {
+    "slug": "automated-retractable-fabric-roof",
+    "category": "smartroof",
+
+    "hero": {
+      "tag": "Outdoor Living Solutions",
+      "title": "Automated Retractable Fabric Roof",
+      "description": "Motorized retractable fabric roof systems designed to provide flexible shade, weather protection, and comfortable outdoor living throughout the year.",
+      "image": "/Automated_Retractable_Fabric_Roof.png"
+    },
+
+    "overview": {
+      "title": "Flexible Retractable Fabric Roof Systems",
+      "image": "/Automated_Retractable_Fabric_Roof.png",
+      "description": "Automated Retractable Fabric Roof systems combine durable weather-resistant fabric with motorized operation to create adaptable outdoor spaces. The roof can be extended or retracted as required, providing protection from sun and light rain while maintaining an open-air environment whenever desired.",
+      "highlights": [
+        "Motorized retractable fabric roof.",
+        "Flexible shade and weather protection.",
+        "Smooth operation with low maintenance."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Motorized Operation",
+          "description": "Smooth opening and closing using remote or smart controls."
+        },
+        {
+          "icon": "Layers",
+          "title": "Weather-Resistant Fabric",
+          "description": "High-quality fabric designed for outdoor durability."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Control",
+          "description": "Compatible with remote controls and home automation systems."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Sun & Rain Protection",
+          "description": "Provides comfortable outdoor coverage throughout changing weather."
+        },
+        {
+          "icon": "Settings",
+          "title": "Flexible Design",
+          "description": "Retracts completely to create an open-air space when required."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Designed for reliable long-term outdoor performance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Villa_Fabric_Roof.webp",
+          "description": "Comfortable outdoor living areas for homes and villas."
+        },
+        {
+          "title": "Hotels & Resorts",
+          "image": "/Hotel_Fabric_Roof.jpg",
+          "description": "Flexible outdoor spaces for hospitality environments."
+        },
+        {
+          "title": "Restaurants & Cafés",
+          "image": "/Restaurant_Fabric_Roof.jpg",
+          "description": "Retractable roofing for outdoor dining areas."
+        },
+        {
+          "title": "Terraces & Patios",
+          "image": "/Terrace_Fabric_Roof.jpg",
+          "description": "Weather-protected terraces, patios, and garden spaces."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Luxury Fabric Roof",
+        "image": "/Luxury_Fabric_Roof.jpeg"
+      },
+      {
+        "title": "Retractable Terrace Roof",
+        "image": "/Retractable_Terrace_Roof.jpg"
+      },
+      {
+        "title": "Outdoor Dining Roof",
+        "image": "/Outdoor_Dining_Roof.jpg"
+      },
+      {
+        "title": "Motorized Fabric Canopy",
+        "image": "/Motorized_Fabric_Canopy.webp"
+      }
+    ]
+  },
+  {
+    "slug": "automated-retractable-aluminum-roof",
+    "category": "smartroof",
+
+    "hero": {
+      "tag": "Outdoor Living Solutions",
+      "title": "Automated Retractable Aluminum Roof",
+      "description": "Motorized retractable aluminium roof systems designed to provide year-round weather protection, natural ventilation, and flexible outdoor living spaces.",
+      "image": "/Automated_Retractable_Aluminum_Roof.jpg"
+    },
+
+    "overview": {
+      "title": "Retractable Aluminium Roof Systems",
+      "image": "/Automated_Retractable_Aluminum_Roof.jpg",
+      "description": "Automated Retractable Aluminium Roof systems feature motorized aluminium panels that open and close smoothly to provide adjustable shade, ventilation, and weather protection. Built with durable aluminium construction, they offer reliable performance and a modern architectural appearance for outdoor spaces.",
+      "highlights": [
+        "Motorized retractable aluminium roof.",
+        "Year-round weather protection.",
+        "Durable, low-maintenance construction."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Motorized Operation",
+          "description": "Smooth opening and closing using remote or smart controls."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Weather Protection",
+          "description": "Provides protection from sun, rain, and changing weather conditions."
+        },
+        {
+          "icon": "Settings",
+          "title": "Natural Ventilation",
+          "description": "Retractable roof design allows fresh air and natural ventilation."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Control",
+          "description": "Compatible with remote controls and home automation systems."
+        },
+        {
+          "icon": "Layers",
+          "title": "Aluminium Construction",
+          "description": "High-quality aluminium provides strength, durability, and corrosion resistance."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Engineered for reliable long-term operation with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Villa_Aluminium_Roof.jpeg",
+          "description": "Elegant roof solutions for outdoor living spaces."
+        },
+        {
+          "title": "Hotels & Resorts",
+          "image": "/Hotel_Aluminium_Roof.jpeg",
+          "description": "Comfortable outdoor areas for hospitality projects."
+        },
+        {
+          "title": "Restaurants & Cafés",
+          "image": "/Restaurant_Aluminium_Roof.webp",
+          "description": "Retractable roofing for outdoor dining spaces."
+        },
+        {
+          "title": "Terraces & Patios",
+          "image": "/Terrace_Aluminium_Roof.webp",
+          "description": "Flexible weather protection for terraces and patios."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Luxury Aluminium Roof",
+        "image": "/Luxury_Aluminium_Roof.webp"
+      },
+      {
+        "title": "Retractable Terrace Roof",
+        "image": "/Retractable_Aluminium_Terrace.jpg"
+      },
+      {
+        "title": "Outdoor Aluminium Roof",
+        "image": "/Outdoor_Aluminium_Roof.jpg"
+      },
+      {
+        "title": "Motorized Aluminium Roof",
+        "image": "/Motorized_Aluminium_Roof.webp"
+      }
+    ]
+  },
+  {
+    "slug": "automated-retractable-awnings",
+    "category": "smartroof",
+
+    "hero": {
+      "tag": "Outdoor Living Solutions",
+      "title": "Automated Retractable Awnings",
+      "description": "Motorized retractable awning systems designed to provide efficient sun shading, weather protection, and enhanced comfort for outdoor spaces.",
+      "image": "/Automated_Retractable_Awnings.jpg"
+    },
+
+    "overview": {
+      "title": "Motorized Retractable Awning Systems",
+      "image": "/Automated_Retractable_Awnings.jpg",
+      "description": "Automated Retractable Awnings provide flexible shade and weather protection through smooth motorized operation. Designed for residential and commercial applications, they extend when needed and retract to preserve open outdoor spaces while enhancing comfort and aesthetics.",
+      "highlights": [
+        "Motorized retractable awning system.",
+        "Effective sun shading and weather protection.",
+        "Modern design with low maintenance."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Motorized Operation",
+          "description": "Smooth extension and retraction using remote or smart controls."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Sun Protection",
+          "description": "Provides effective shade for comfortable outdoor environments."
+        },
+        {
+          "icon": "Layers",
+          "title": "Weather-Resistant Fabric",
+          "description": "Durable outdoor fabric designed for long-lasting performance."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Smart Control",
+          "description": "Compatible with remote controls and home automation systems."
+        },
+        {
+          "icon": "Settings",
+          "title": "Space Flexibility",
+          "description": "Retracts completely to maintain an open outdoor area."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Reliable construction designed for everyday outdoor use."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Residential Villas",
+          "image": "/Villa_Awning.webp",
+          "description": "Comfortable shading for patios, balconies, and gardens."
+        },
+        {
+          "title": "Hotels & Resorts",
+          "image": "/Hotel_Awning.avif",
+          "description": "Outdoor seating and relaxation areas with adjustable shade."
+        },
+        {
+          "title": "Restaurants & Cafés",
+          "image": "/Restaurant_Awning.jpg",
+          "description": "Weather-protected outdoor dining spaces."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Awning.webp",
+          "description": "Retractable shading for entrances and outdoor spaces."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Luxury Retractable Awning",
+        "image": "/Luxury_Retractable_Awning.avif"
+      },
+      {
+        "title": "Residential Awning",
+        "image": "/Residential_Awning.avif"
+      },
+      {
+        "title": "Restaurant Outdoor Awning",
+        "image": "/Restaurant_Outdoor_Awning.webp"
+      },
+      {
+        "title": "Motorized Awning System",
+        "image": "/Hotel_Awning.avif"
+      }
+    ]
+  },
+  {
+    "slug": "tripod-turnstiles",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "Entrance Automation",
+      "title": "Tripod Turnstiles",
+      "description": "Compact tripod turnstile systems designed to provide secure, controlled, and efficient pedestrian access for a wide range of facilities.",
+      "image": "/Tripod_Turnstiles.png"
+    },
+
+    "overview": {
+      "title": "Reliable Pedestrian Access Control",
+      "image": "/Tripod_Turnstiles.png",
+      "description": "Tripod Turnstiles provide controlled pedestrian access through a compact and durable design. Suitable for indoor and outdoor installations, they integrate with access control systems to ensure smooth, secure, and reliable entry management.",
+      "highlights": [
+        "Compact and durable design.",
+        "Controlled pedestrian access.",
+        "Compatible with modern access control systems."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Controlled Access",
+          "description": "Provides secure entry for authorized users."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Access Control Integration",
+          "description": "Compatible with RFID, biometric, QR code, and card reader systems."
+        },
+        {
+          "icon": "Layers",
+          "title": "Compact Design",
+          "description": "Space-efficient construction for various installation environments."
+        },
+        {
+          "icon": "Settings",
+          "title": "Smooth Operation",
+          "description": "Designed for reliable and consistent pedestrian flow."
+        },
+        {
+          "icon": "Lock",
+          "title": "High Durability",
+          "description": "Robust construction suitable for continuous daily operation."
+        },
+        {
+          "icon": "Zap",
+          "title": "Low Maintenance",
+          "description": "Engineered for dependable performance with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Office Buildings",
+          "image": "/Office_Tripod_Turnstile.jpg",
+          "description": "Controlled employee and visitor access."
+        },
+        {
+          "title": "Metro Stations",
+          "image": "/Office_Tripod_Turnstile.jpeg",
+          "description": "Efficient passenger entry management."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Tripod_Turnstile.jpeg",
+          "description": "Secure workforce access control."
+        },
+        {
+          "title": "Educational Institutions",
+          "image": "/Education_Tripod_Turnstile.jpeg",
+          "description": "Managed entry for students, staff, and visitors."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Stainless Steel Tripod Turnstile",
+        "image": "/Stainless_Steel_Tripod_Turnstile.png"
+      },
+      {
+        "title": "Office Entrance Turnstile",
+        "image": "/Office_Entrance_Turnstile.avif"
+      },
+      {
+        "title": "Metro Access Turnstile",
+        "image": "/Metro_Access_Turnstile.jpg"
+      },
+      {
+        "title": "Access Control Turnstile",
+        "image": "/Access_Control_Turnstile.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "flap-barriers",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "Entrance Automation",
+      "title": "Flap Barriers",
+      "description": "Modern flap barrier systems designed to provide fast, secure, and efficient pedestrian access for commercial, corporate, and public facilities.",
+      "image": "/flap-barriers.png"
+    },
+
+    "overview": {
+      "title": "Intelligent Pedestrian Access Control",
+      "image": "/flap-barriers.png",
+      "description": "Flap Barrier systems provide controlled pedestrian access through automatic barrier wings that open and close smoothly for authorized users. Their modern design and high throughput make them suitable for locations requiring secure and efficient entry management.",
+      "highlights": [
+        "Fast and secure pedestrian access.",
+        "Automatic barrier wing operation.",
+        "Compatible with modern access control systems."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Secure Access",
+          "description": "Allows entry only to authorized users."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Access Control Integration",
+          "description": "Compatible with RFID, biometric, QR code, and card reader systems."
+        },
+        {
+          "icon": "Zap",
+          "title": "High Throughput",
+          "description": "Supports smooth and efficient pedestrian flow."
+        },
+        {
+          "icon": "Settings",
+          "title": "Automatic Operation",
+          "description": "Barrier wings open and close quickly for seamless access."
+        },
+        {
+          "icon": "Layers",
+          "title": "Modern Design",
+          "description": "Elegant appearance suitable for contemporary entrances."
+        },
+        {
+          "icon": "Lock",
+          "title": "Reliable Performance",
+          "description": "Designed for continuous operation with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Corporate Offices",
+          "image": "/Corporate_Flap_Barrier.jpg",
+          "description": "Secure employee and visitor access control."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Corporate_Flap_Barrier.webp",
+          "description": "Controlled entry for offices and business centers."
+        },
+        {
+          "title": "Metro Stations",
+          "image": "/Metro_Flap_Barrier.jpeg",
+          "description": "Efficient passenger access management."
+        },
+        {
+          "title": "Public Facilities",
+          "image": "/Public_Flap_Barrier.webp",
+          "description": "Reliable pedestrian access for high-traffic environments."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Glass Flap Barrier",
+        "image": "/Glass_Flap_Barrier.jpg"
+      },
+      {
+        "title": "Office Entrance Barrier",
+        "image": "/Office_Entrance_Flap_Barrier.jpeg"
+      },
+      {
+        "title": "Metro Station Barrier",
+        "image": "/Metro_Station_Flap_Barrier.avif"
+      },
+      {
+        "title": "Access Control Flap Barrier",
+        "image": "/Access_Control_Flap_Barrier.webp"
+      }
+    ]
+  },
+  {
+    "slug": "speed-gates",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "Entrance Automation",
+      "title": "Speed Gates",
+      "description": "High-speed gate systems designed to provide secure, fast, and efficient pedestrian access for modern commercial and public facilities.",
+      "image": "/Speed_Gates.png"
+    },
+
+    "overview": {
+      "title": "High-Speed Pedestrian Access",
+      "image": "/Speed_Gates.png",
+      "description": "Speed Gate systems provide rapid and controlled pedestrian access through automatic barrier panels. Designed for high-traffic environments, they combine modern aesthetics with reliable operation and seamless integration with access control technologies.",
+      "highlights": [
+        "Fast and secure pedestrian access.",
+        "High throughput for busy facilities.",
+        "Compatible with modern access control systems."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "High-Speed Operation",
+          "description": "Provides rapid opening and closing for efficient pedestrian flow."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Secure Access",
+          "description": "Allows entry only to authorized users."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Access Control Integration",
+          "description": "Compatible with RFID, biometric, QR code, and card reader systems."
+        },
+        {
+          "icon": "Settings",
+          "title": "Automatic Operation",
+          "description": "Smooth barrier movement for reliable daily operation."
+        },
+        {
+          "icon": "Layers",
+          "title": "Modern Design",
+          "description": "Elegant appearance suitable for contemporary building entrances."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Engineered for dependable long-term performance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Corporate Offices",
+          "image": "/Corporate_Speed_Gate.jpeg",
+          "description": "Secure employee and visitor access."
+        },
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Speed_Gate.jpg",
+          "description": "Controlled pedestrian entry for business facilities."
+        },
+        {
+          "title": "Airports & Metro Stations",
+          "image": "/Airport_Metro_Speed_Gate.png",
+          "description": "High-throughput passenger access management."
+        },
+        {
+          "title": "Government & Public Buildings",
+          "image": "/Government_Speed_Gate.png",
+          "description": "Reliable access control for secure facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Glass Speed Gate",
+        "image": "/Glass_Speed_Gate.webp"
+      },
+      {
+        "title": "Corporate Entrance Gate",
+        "image": "/Corporate_Entrance_Gate_1.jpeg"
+      },
+      {
+        "title": "Airport Speed Gate",
+        "image": "/Airport_Speed_Gate.png"
+      },
+      {
+        "title": "Automatic Speed Gate",
+        "image": "/Automatic_Speed_Gate.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "automatic-bollards",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "Entrance Automation",
+      "title": "Automatic Bollards",
+      "description": "Automatic retractable bollard systems designed to provide secure vehicle access control for commercial, residential, and high-security environments.",
+      "image": "/Automatic_Bollards.png"
+    },
+
+    "overview": {
+      "title": "Reliable Vehicle Access Control",
+      "image": "/Automatic_Bollards.png",
+      "description": "Automatic Bollards provide controlled vehicle access through motorized retractable posts that rise and lower as required. Designed for security and durability, they integrate with modern access control systems while maintaining the appearance of the surrounding environment.",
+      "highlights": [
+        "Motorized retractable bollard system.",
+        "Secure vehicle access control.",
+        "Compatible with modern access control systems."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Vehicle Security",
+          "description": "Restricts unauthorized vehicle access to protected areas."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Access Control Integration",
+          "description": "Compatible with RFID, remote controls, ANPR, and access control systems."
+        },
+        {
+          "icon": "Zap",
+          "title": "Automatic Operation",
+          "description": "Motorized raising and lowering for smooth vehicle movement."
+        },
+        {
+          "icon": "Layers",
+          "title": "Durable Construction",
+          "description": "Engineered for reliable operation in demanding environments."
+        },
+        {
+          "icon": "Settings",
+          "title": "Weather Resistant",
+          "description": "Designed for continuous outdoor operation in various weather conditions."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Provides dependable long-term performance with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Bollards.jpeg",
+          "description": "Controlled vehicle entry for office and business facilities."
+        },
+        {
+          "title": "Government Facilities",
+          "image": "/Government_Bollards.webp",
+          "description": "High-security vehicle access control."
+        },
+        {
+          "title": "Residential Communities",
+          "image": "/Residential_Bollards.jpeg",
+          "description": "Secure entry for gated residential developments."
+        },
+        {
+          "title": "Airports & Public Spaces",
+          "image": "/Airport_Bollards.jpg",
+          "description": "Vehicle restriction for public and sensitive locations."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Automatic Retractable Bollards",
+        "image": "/Automatic_Retractable_Bollards.png"
+      },
+      {
+        "title": "Commercial Entrance Bollards",
+        "image": "/Commercial_Entrance_Bollards.jpg"
+      },
+      {
+        "title": "High Security Bollards",
+        "image": "/High_Security_Bollards.jpg"
+      },
+      {
+        "title": "Vehicle Access Bollards",
+        "image": "/Vehicle_Access_Bollards.webp"
+      }
+    ]
+  },
+  {
+    "slug": "road-blockers",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "Entrance Automation",
+      "title": "Road Blockers",
+      "description": "Heavy-duty hydraulic road blocker systems designed to provide maximum vehicle access control and perimeter security for high-security facilities.",
+      "image": "/Road_Blockers.png"
+    },
+
+    "overview": {
+      "title": "High-Security Vehicle Protection",
+      "image": "/Road_Blockers.png",
+      "description": "Road Blockers are hydraulic security barriers designed to prevent unauthorized vehicle access to protected areas. Built for demanding security applications, they provide rapid operation, reliable performance, and seamless integration with modern access control systems.",
+      "highlights": [
+        "Hydraulic vehicle blocking system.",
+        "High-security perimeter protection.",
+        "Compatible with modern access control systems."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "title": "Maximum Security",
+          "description": "Provides effective protection against unauthorized vehicle access."
+        },
+        {
+          "icon": "Zap",
+          "title": "Rapid Operation",
+          "description": "Fast hydraulic deployment for immediate vehicle restriction."
+        },
+        {
+          "icon": "Cpu",
+          "title": "Access Control Integration",
+          "description": "Compatible with RFID, ANPR, remote controls, and security management systems."
+        },
+        {
+          "icon": "Layers",
+          "title": "Heavy-Duty Construction",
+          "description": "Designed for continuous operation in demanding environments."
+        },
+        {
+          "icon": "Settings",
+          "title": "Reliable Performance",
+          "description": "Engineered for dependable operation with minimal downtime."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Built for long service life with minimal maintenance requirements."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Government Facilities",
+          "image": "/Government_Road_Blocker.webp",
+          "description": "High-security vehicle access control for government premises."
+        },
+        {
+          "title": "Military Bases",
+          "image": "/Military_Road_Blocker.webp",
+          "description": "Perimeter protection for defense installations."
+        },
+        {
+          "title": "Airports",
+          "image": "/Airport_Road_Blocker.jpg",
+          "description": "Controlled vehicle entry for airport security zones."
+        },
+        {
+          "title": "Data Centers",
+          "image": "/Data_Center_Road_Blocker.jpg",
+          "description": "Vehicle security for critical infrastructure and sensitive facilities."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Hydraulic Road Blocker",
+        "image": "/Hydraulic_Road_Blocker.webp"
+      },
+      {
+        "title": "High Security Entrance",
+        "image": "/High_Security_Entrance.webp"
+      },
+      {
+        "title": "Vehicle Security Barrier",
+        "image": "/Vehicle_Security_Barrier.jpg"
+      },
+      {
+        "title": "Automatic Road Blocker",
+        "image": "/Automatic_Road_Blocker.jpeg"
+      }
+    ]
+  },
+  {
+    "slug": "boom-barriers",
+    "category": "entrance-automation",
+
+    "hero": {
+      "tag": "Entrance Automation",
+      "title": "Boom Barriers",
+      "description": "Automatic boom barrier systems designed to provide fast, secure, and reliable vehicle access control for commercial, residential, industrial, and public facilities.",
+      "image": "/Boom_Barriers.png"
+    },
+
+    "overview": {
+      "title": "Efficient Vehicle Access Control",
+      "image": "/Boom_Barriers.png",
+      "description": "Boom Barrier systems provide controlled vehicle access through automatic boom arm operation. Designed for continuous use, they deliver fast opening and closing while integrating seamlessly with modern access control and parking management systems.",
+      "highlights": [
+        "Fast automatic barrier operation.",
+        "Reliable vehicle access control.",
+        "Compatible with modern access control systems."
+      ]
+    },
+
+    "features": {
+      "title": "Key Features",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Fast Operation",
+          "description": "High-speed opening and closing for efficient vehicle movement."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Secure Access",
+          "description": "Controls vehicle entry for authorized users."
+        },
+        {
+          "icon": "Cpu",
+          "title": "System Integration",
+          "description": "Compatible with RFID, ANPR, ticketing, parking, and access control systems."
+        },
+        {
+          "icon": "Layers",
+          "title": "Continuous Duty",
+          "description": "Designed for reliable operation in high-traffic environments."
+        },
+        {
+          "icon": "Settings",
+          "title": "Durable Construction",
+          "description": "Engineered for long-term outdoor performance."
+        },
+        {
+          "icon": "Lock",
+          "title": "Low Maintenance",
+          "description": "Provides dependable operation with minimal maintenance."
+        }
+      ]
+    },
+
+    "applications": {
+      "title": "Ideal Applications",
+      "items": [
+        {
+          "title": "Commercial Buildings",
+          "image": "/Commercial_Boom_Barrier.jpeg",
+          "description": "Vehicle access control for offices and business parks."
+        },
+        {
+          "title": "Residential Communities",
+          "image": "/Residential_Boom_Barrier-2.jpg",
+          "description": "Controlled entry for gated communities and apartments."
+        },
+        {
+          "title": "Industrial Facilities",
+          "image": "/Industrial_Boom_Barrier.jpg",
+          "description": "Secure vehicle management for factories and warehouses."
+        },
+        {
+          "title": "Parking Facilities",
+          "image": "/Parking_Boom_Barrier.jpg",
+          "description": "Automated vehicle entry and exit for parking areas."
+        }
+      ]
+    },
+
+    "gallery": [
+      {
+        "title": "Automatic Boom Barrier",
+        "image": "/Automatic_Boom_Barrier.jpeg"
+      },
+      {
+        "title": "Commercial Entrance Barrier",
+        "image": "/Commercial_Entrance_Barrier.jpg"
+      },
+      {
+        "title": "Parking Access Barrier",
+        "image": "/Parking_Access_Barrier.jpeg"
+      },
+      {
+        "title": "Vehicle Access Control",
+        "image": "/Vehicle_Access_Control.webp"
+      }
+    ]
+  }
+]
