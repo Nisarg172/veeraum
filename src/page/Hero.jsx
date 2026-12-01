@@ -43,7 +43,7 @@ export default function Hero() {
       </AnimatePresence>
 
       {/* HERO CONTENT */}
-      <div className="relative z-10 h-full max-w-7xl mx-auto px-6 flex flex-col justify-center">
+      <div className="relative z-10 h-full max-w-7xl mx-auto px-6 flex flex-col justify-center ">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           animate={{ opacity: 1, x: 0 }}
