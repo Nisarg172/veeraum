@@ -498,20 +498,7 @@ export default function About() {
       variants={fadeInUp}
       className="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10"
     >
-      <div className="max-w-2xl">
-        <div className="flex items-center gap-3 mb-3">
-          <span className="h-px w-8 bg-brand" aria-hidden="true" />
-
-          <span className="font-mono text-xs uppercase tracking-widest text-brand font-semibold">
-            OUR LEADERSHIP
-          </span>
-        </div>
-
-        <h2 className="font-display text-3xl lg:text-4xl text-[#12161C] uppercase tracking-tight">
-          Meet the Team Behind{" "}
-          <span className="text-brand">Veeraum</span>
-        </h2>
-      </div>
+     
     </motion.div>
 
     <motion.div
