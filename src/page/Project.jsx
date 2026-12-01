@@ -131,26 +131,7 @@ export default function Project() {
             </motion.div>
 
             {/* Counter Card */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="lg:col-span-4 bg-white/5 border border-white/10 p-8 backdrop-blur-md"
-            >
-              <div className="flex items-center gap-3 mb-3">
-                <Building2 size={20} className="text-brand" />
-                <span className="font-mono text-xs uppercase tracking-wider text-slate-300">
-                  Infrastructure Record
-                </span>
-              </div>
-              <div className="font-display text-5xl font-bold text-white mb-2">
-                250+
-              </div>
-              <p className="text-slate-400 text-xs leading-relaxed font-mono">
-                Precision installations built for durability, security, and
-                seamless facility integration.
-              </p>
-            </motion.div>
+          
           </div>
         </div>
       </section>
