@@ -494,26 +494,27 @@ export default function Navbar() {
           </div>
 
           {/* Desktop CTA */}
-          <div className="hidden lg:flex items-center shrink-0">
-            <button
-              onClick={() => {
-                window.location.href =
-                  "mailto:info@veeraum.com?subject=Project Inquiry";
-              }}
-              className="group relative px-6 py-3 overflow-hidden bg-[#12161C] text-white transition-all duration-300 active:scale-95"
-            >
-              <div className="absolute inset-0 bg-brand translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
-              <div className="relative z-10 flex items-center gap-2">
-                <span className="text-[11px] font-semibold uppercase tracking-widest text-white">
-                  Start Project
-                </span>
-                <ArrowRight
-                  size={14}
-                  className="text-white group-hover:translate-x-1 transition-transform duration-300"
-                />
-              </div>
-            </button>
-          </div>
+         
+<div className="hidden lg:flex items-center shrink-0">
+  <a
+    href="mailto:info@veeraum.com?subject=Project%20Inquiry"
+    className="group relative px-6 py-3 overflow-hidden bg-[#12161C] text-white transition-all duration-300 active:scale-95 cursor-pointer"
+  >
+    <div className="absolute inset-0 bg-brand translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
+
+    <div className="relative z-10 flex items-center gap-2">
+      <span className="text-[11px] font-semibold uppercase tracking-widest text-white">
+        Start Project
+      </span>
+
+      <ArrowRight
+        size={14}
+        className="text-white group-hover:translate-x-1 transition-transform duration-300"
+      />
+    </div>
+  </a>
+</div>
+
 
           {/* Mobile Toggle */}
           <button

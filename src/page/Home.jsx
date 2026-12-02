@@ -31,7 +31,7 @@ export default function Home() {
       description:
         "High-performance industrial doors, gates, shutters and smart automation systems engineered for modern commercial and industrial infrastructure.",
       primaryBtn: "Explore Products",
-      primaryPath: "/products",
+      primaryPath: "/products/high-speed-doors",
       secondaryBtn: "Contact Us",
       secondaryPath: "/contact",
       image: "/Industrial_High_Speed_Roller_Doors.png",
