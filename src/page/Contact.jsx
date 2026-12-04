@@ -518,7 +518,7 @@ export default function Contact() {
           })}
         </motion.div>
 
-        <div className="border border-[#D8DBDE] bg-[#E5E3DF] p-2 shadow-sm">
+        {/* <div className="border border-[#D8DBDE] bg-[#E5E3DF] p-2 shadow-sm">
           <div className="relative aspect-21/9 min-h-[380px] w-full bg-[#e5e3df] overflow-hidden">
             <AnimatePresence mode="wait">
               <motion.iframe
@@ -539,7 +539,7 @@ export default function Contact() {
               />
             </AnimatePresence>
           </div>
-        </div>
+        </div> */}
       </section>
     </div>
   );
