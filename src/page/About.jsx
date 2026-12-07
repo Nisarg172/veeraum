@@ -120,6 +120,7 @@ export default function About() {
       logo: "/CAISimages.png",
       website: "https://cais.eu/",
       catalog: "/KATALOG_CAIS_2026.pdf",
+       authorized: true,
     },
     {
       name: "GI:BI:DI",
@@ -131,6 +132,7 @@ export default function About() {
       logo: "/GIBIDI_img.png",
       website: "https://www.gibidi.com/",
       catalog: "/GiBiDi_Flyer_Fiera_2025_ENG_STAMPA.pdf",
+       authorized: true,
     },
     {
       name: "ELKO EP",
@@ -142,6 +144,7 @@ export default function About() {
       logo: "/elkoep-india.png",
       website: "https://www.elkoep.com/",
       catalog: "/Product overview 2026 india R1.pdf",
+       authorized: true,
     },
     {
       name: "OMERAS",
@@ -153,6 +156,7 @@ export default function About() {
       logo: "/omeras_logo-2.jpeg",
       website: "https://www.omeras.de/en/",
       catalog: "/OMERAS.pdf",
+       authorized: true,
     },
     {
       name: "Aelius Turbina",
@@ -164,6 +168,7 @@ export default function About() {
       logo: "/Aelius_logo.jpeg",
       website: "https://aeliusturbina.com/",
       catalog: "/Aelius Company and BIPV profile.pdf",
+       authorized: true,
     },
     {
       name: "KBB",
@@ -179,7 +184,43 @@ export default function About() {
       website: "https://www.kbbdoor.com",
 
       catalog: "/DOC-20260701-WA0011..pdf",
+       authorized: true,
     },
+    {
+  name: "FLIC",
+  country: "Sweden",
+  flag: "/Sweden-flag.png",
+  category: "Smart Home, IoT & Wireless Automation Solutions",
+  description:
+    "Swedish technology brand specializing in innovative wireless smart buttons, smart controllers, and IoT automation solutions. Flic enables seamless control of smart home devices, lighting, music, and business operations through intuitive physical controllers and advanced automation integrations.",
+  logo: "/FLIC_logo.png",
+  website: "https://flic.io/",
+  catalog: "/Flic Brochure.pdf",
+   authorized: true,
+},
+{
+  name: "Home Assistant",
+  category: "Open-Source Smart Home & Building Automation",
+  flag: "/USA_LOGO.png",
+    country: "USA",
+  description:
+  "An open-source smart home automation platform focused on local control, privacy, and seamless device integration. It connects and automates thousands of smart devices, including lighting, security, sensors, climate control, and IoT systems through one centralized platform.",
+  logo: "/home-assistant-logo.png",
+  website: "https://www.home-assistant.io/",
+  catalog: "https://www.home-assistant.io/docs/",
+},
+{
+  name: "Arylic",
+  country: "China",
+  flag: "/china_img.svg",
+  category: "Wireless Audio Streaming & Multiroom Audio Systems",
+  description:
+    "Arylic specializes in wireless audio streaming solutions, smart amplifiers, music streamers, and multiroom audio systems. Its innovative products support Wi-Fi, Bluetooth, AirPlay, Google Cast, and seamless smart home audio integration, delivering high-quality sound and flexible audio control for modern residential and commercial spaces.",
+  logo: "/Arylic_logo.avif",
+  website: "https://www.arylic.com/",
+  catalog: "",
+  authorized: true,
+},
   ];
 
   const coreValues = [
@@ -367,164 +408,149 @@ export default function About() {
               across India.
             </p>
           </motion.div>
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={staggerContainer}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12"
-          >
-            {brandPartners.map((partner, index) => (
-              <motion.div
-                key={index}
-                variants={fadeInUp}
-                whileHover={{ y: -6 }}
-                transition={{ duration: 0.3 }}
-                className="relative group p-0.5 rounded-sm overflow-hidden transition-all duration-300 shadow-sm hover:shadow-2xl"
-              >
-                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 overflow-hidden rounded-sm pointer-events-none">
-                  <div className="absolute -inset-[150%] animate-border-rotate flex items-center justify-center">
-                    <div className="w-full h-full bg-[conic-gradient(from_0deg,transparent_0_300deg,#D4AF37_340deg,#FFF3B0_360deg)]" />
-                  </div>
-                </div>
-
-                <div className="absolute inset-0 border border-[#D8DBDE] group-hover:opacity-0 transition-opacity duration-300 pointer-events-none rounded-sm" />
-
-                <div className="relative w-full h-full bg-white p-6 flex flex-col justify-between rounded-sm overflow-hidden z-10">
-                  <div>
-                    <div className="flex items-center justify-between gap-2 mb-6 pb-4 border-b border-[#D8DBDE]/60">
-                      <div className="flex items-center gap-2">
-                        <img
-                          src={partner.flag}
-                          alt={partner.country}
-                          className="w-5 h-3.5 object-cover rounded-sm border border-[#D8DBDE]"
-                          onError={(e) => {
-                            e.currentTarget.style.display = "none";
-                          }}
-                        />
-
-                        <span className="font-mono text-xs uppercase tracking-wider text-[#3D4A5C] font-medium">
-                          {partner.country}
-                        </span>
-                      </div>
-
-                      <span className="font-mono text-[9px] uppercase tracking-wider text-brand bg-[#F7F6F3] border border-[#D8DBDE] px-2 py-1 font-semibold">
-                        Authorized
-                      </span>
-                    </div>
-
-                    <div className="w-full h-24 flex items-center justify-center mb-6">
-                      <img
-                        src={partner.logo}
-                        alt={partner.name}
-                        className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
-                      />
-                    </div>
-
-                    <h3 className="font-display text-xl font-semibold uppercase text-[#12161C] mb-2">
-                      {partner.name}
-                    </h3>
-
-                    <p className="font-mono text-xs uppercase tracking-wider text-brand font-semibold mb-3">
-                      {partner.category}
-                    </p>
-
-                    <p className="text-[#3D4A5C] text-sm leading-relaxed">
-                      {partner.description}
-                    </p>
-                  </div>
-
-                  <div
-                    className="
-                    absolute inset-0
-                    bg-black/35
-                    backdrop-blur-[1px]
-                    flex flex-col items-center justify-center gap-4
-                    opacity-0
-                    group-hover:opacity-100
-                    transition-all duration-300 ease-in-out
-                    z-20
-                  "
-                  >
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        window.open(partner.website, "_blank");
-                      }}
-                      className="w-[210px] flex items-center justify-center gap-2 bg-brand text-[#12161C] font-semibold py-3 rounded-md hover:scale-105 transition duration-300 shadow-md"
-                    >
-                      <Globe size={18} />
-                      Visit Website
-                    </button>
-
-                    <a
-                      href={partner.catalog}
-                      download
-                      onClick={(e) => e.stopPropagation()}
-                      className="w-[210px] flex items-center justify-center gap-2 border border-white text-white py-3 rounded-md hover:bg-white hover:text-[#12161C] transition duration-300 shadow-md"
-                    >
-                      <Download size={18} />
-                      Download Catalog
-                    </a>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeInUp}
-            className="text-center pt-8 max-w-3xl mx-auto"
-          >
-            <p className="text-[#12161C] font-mono text-xs uppercase tracking-wider leading-relaxed font-semibold">
-              "We proudly deliver globally trusted technologies backed by local
-              engineering expertise, installation, and after-sales support
-              throughout India."
-            </p>
-          </motion.div>
-        </div>
-      </section>
-     <section className="py-20 lg:py-20 bg-[#F9F9FB] relative overflow-hidden">
-  <div className="absolute inset-0 opacity-[0.03] pointer-events-none" />
-
-  <div className="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
+         
+<motion.div
+  initial="hidden"
+  whileInView="visible"
+  viewport={{ once: true }}
+  variants={staggerContainer}
+  className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12"
+>
+  {brandPartners.map((partner, index) => (
     <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true }}
+      key={index}
       variants={fadeInUp}
-      className="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10"
+      whileHover={{ y: -6 }}
+      transition={{ duration: 0.3 }}
+      className="relative group p-0.5 rounded-sm overflow-hidden transition-all duration-300 shadow-sm hover:shadow-2xl"
     >
-      <div className="max-w-2xl">
-        <div className="flex items-center gap-3 mb-3">
-          <span className="h-px w-8 bg-brand" aria-hidden="true" />
+      {/* Animated Border */}
+      <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 overflow-hidden rounded-sm pointer-events-none">
+        <div className="absolute -inset-[150%] animate-border-rotate flex items-center justify-center">
+          <div className="w-full h-full bg-[conic-gradient(from_0deg,transparent_0_300deg,#D4AF37_340deg,#FFF3B0_360deg)]" />
+        </div>
+      </div>
 
-          <span className="font-mono text-xs uppercase tracking-widest text-brand font-semibold">
-            OUR LEADERSHIP
-          </span>
+      <div className="absolute inset-0 border border-[#D8DBDE] group-hover:opacity-0 transition-opacity duration-300 pointer-events-none rounded-sm" />
+
+      <div className="relative w-full h-full bg-white p-6 flex flex-col justify-between rounded-sm overflow-hidden z-10">
+        <div>
+
+          {/* Country, Flag & Authorized */}
+          <div className="flex items-center justify-between gap-2 mb-6 pb-4 border-b border-[#D8DBDE]/60">
+
+            {/* Country & Flag */}
+            {partner.country ? (
+              <div className="flex items-center gap-2">
+                {partner.flag && (
+                  <img
+                    src={partner.flag}
+                    alt={partner.country}
+                    className="w-5 h-3.5 object-cover rounded-sm border border-[#D8DBDE]"
+                    onError={(e) => {
+                      e.currentTarget.style.display = "none";
+                    }}
+                  />
+                )}
+
+                <span className="font-mono text-xs uppercase tracking-wider text-[#3D4A5C] font-medium">
+                  {partner.country}
+                </span>
+              </div>
+            ) : (
+              <div />
+            )}
+
+            {/* Authorized Badge */}
+            {partner.authorized === true && (
+              <span className="font-mono text-[9px] uppercase tracking-wider text-brand bg-[#F7F6F3] border border-[#D8DBDE] px-2 py-1 font-semibold">
+                Authorized
+              </span>
+            )}
+
+          </div>
+
+          {/* Logo - Only show if available */}
+          <div className="w-full h-24 flex items-center justify-center mb-6">
+            {partner.logo && (
+              <img
+                src={partner.logo}
+                alt={partner.name}
+                className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                onError={(e) => {
+                  e.currentTarget.style.display = "none";
+                }}
+              />
+            )}
+          </div>
+
+          {/* Brand Name */}
+          <h3 className="font-display text-xl font-semibold uppercase text-[#12161C] mb-2">
+            {partner.name}
+          </h3>
+
+          {/* Category */}
+          <p className="font-mono text-xs uppercase tracking-wider text-brand font-semibold mb-3">
+            {partner.category}
+          </p>
+
+          {/* Description */}
+          <p className="text-[#3D4A5C] text-sm leading-relaxed">
+            {partner.description}
+          </p>
+
         </div>
 
-        <h2 className="font-display text-3xl lg:text-4xl text-[#12161C] uppercase tracking-tight">
-          Meet the Team Behind{" "}
-          <span className="text-brand">Veeraum</span>
-        </h2>
+        {/* Hover Overlay */}
+        <div
+          className="
+            absolute inset-0
+            bg-black/35
+            backdrop-blur-[1px]
+            flex flex-col items-center justify-center gap-4
+            opacity-0
+            group-hover:opacity-100
+            transition-all duration-300 ease-in-out
+            z-20
+          "
+        >
+
+          {/* Visit Website - Only if available */}
+          {partner.website && (
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                window.open(partner.website, "_blank", "noopener,noreferrer");
+              }}
+              className="w-[210px] flex items-center justify-center gap-2 bg-brand text-[#12161C] font-semibold py-3 rounded-md hover:scale-105 transition duration-300 shadow-md"
+            >
+              <Globe size={18} />
+              Visit Website
+            </button>
+          )}
+
+          {/* Download Catalog - Only if available */}
+          {partner.catalog && (
+            <a
+              href={partner.catalog}
+              download
+              onClick={(e) => e.stopPropagation()}
+              className="w-[210px] flex items-center justify-center gap-2 border border-white text-white py-3 rounded-md hover:bg-white hover:text-[#12161C] transition duration-300 shadow-md"
+            >
+              <Download size={18} />
+              Download Catalog
+            </a>
+          )}
+
+        </div>
       </div>
     </motion.div>
+  ))}
+</motion.div>
 
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true }}
-      variants={staggerContainer}
-      className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
-    >
-     
-    </motion.div>
-  </div>
-</section>
+        </div>
+      </section>
+    
 
       <section className="py-3 md:py-20 lg:py-10  text-white border-t border-[#D8DBDE]">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
