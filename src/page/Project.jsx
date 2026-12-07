@@ -130,8 +130,6 @@ export default function Project() {
               </p>
             </motion.div>
 
-            {/* Counter Card */}
-          
           </div>
         </div>
       </section>
