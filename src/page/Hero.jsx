@@ -53,7 +53,7 @@ export default function Hero() {
           <div className="flex items-center gap-3 mb-4 md:mb-6">
             <div className={`h-0.5 w-8 md:w-12 ${brandGoldBg}`} />
             <span
-              className={`text-[10px] md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.5em] ${brandGold}`}
+              className={`text-[10px] md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.5em] ${brandGold}` }
             >
               Engineering Excellence
             </span>
