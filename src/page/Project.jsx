@@ -129,13 +129,11 @@ export default function Project() {
                 delivered across India.
               </p>
             </motion.div>
-
           </div>
         </div>
       </section>
 
       <section className="py-10 max-w-7xl mx-auto px-6 lg:px-10">
-        {/* Category Filter Controls */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-8 pb-8 border-b border-[#E5E7EB]">
           <div>
             <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand block mb-2 font-semibold">

@@ -190,7 +190,6 @@ export default function Contact() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-24 pb-24 relative z-10">
-
           <motion.div
             initial="hidden"
             animate="visible"

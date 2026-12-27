@@ -257,7 +257,6 @@ export default function ProductDetail() {
 
       <section className=" lg:py-6 bg-[#F7F6F3] text-[#12161C] ">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        
           <div className="mb-8">
             <div className="border-l-4 border-brand pl-4">
               <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-brand block mb-1">
